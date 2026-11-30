@@ -1,0 +1,998 @@
+{
+  "meta": {
+    "code": "en",
+    "name": "English",
+    "flag": "EN"
+  },
+  "langLabel": "Language / Spielsprache",
+  "soundLabel": "Combat & UI Sound Effects",
+  "soundMute": "Muted (Click to Enable)",
+  "soundUnmute": "Enabled (Click to Mute)",
+  "ambientLabel": "Ocean Waves & Harbor Ambience",
+  "ambientMute": "Muted (Click to Enable)",
+  "ambientUnmute": "Enabled (Click to Mute)",
+  "tipsLabel": "Controls & Keybind Bar",
+  "tipsShow": "Visible",
+  "tipsHide": "Hidden",
+  "saveSlotsTitle": "Savegames (Save & Load)",
+  "emptySlot": "Empty Save Slot",
+  "saveBtn": "Save",
+  "loadBtn": "Load",
+  "mpSectionLabel": "Multiplayer & League Arena",
+  "mpOpenWorld": "Open Caribbean (1–4 Co-op)",
+  "mpDeathmatch": "Free Naval Skirmish (Warm-up)",
+  "mpLeaguePvp": "Ranked League (1v1 / 2v2)",
+  "abandonMissionBtn": "Abandon Mission",
+  "activeBadge": "Active",
+  "boardingProtected": "Boarding Action (Protected)",
+  "broadside": "[N] Broadside",
+  "broadsideSub": "Full Volley",
+  "singleFire": "[N] Single Shot",
+  "singleSub": "Aimed",
+  "combatMode": "[C] Battle Sails",
+  "combatSub": "Guns Ready",
+  "travelMode": "[C] Cruise",
+  "travelSub": "+18% Speed",
+  "buyTab": "Buy",
+  "sellTab": "Sell",
+  "fullLoad": "Max",
+  "ghostFireWarn": "SOUL-FIRE ABOARD! [X]",
+  "noDisguise": "True",
+  "ownFlag": "True Colors",
+  "quickSupply": "Quick Supplies",
+  "renameShipBtn": "Rename",
+  "reputationLabel": "Rep",
+  "rowboatCoastPrompt": "Rowboat / Shore Party [G]",
+  "waitUntilBtn": "Wait",
+  "waypointClickHint": "Click on the sea chart to plot a compass waypoint (Right-click = Clear).",
+  "whirlpoolWarn": "MAELSTROM PULL!",
+  "hud": {
+    "hull": "Hull:",
+    "sail": "Sails:",
+    "crew": "Crew:",
+    "morale": "Morale:",
+    "portSide": "Port (Q)",
+    "stbdSide": "Starboard (E)",
+    "ammoRound": "[1] Round",
+    "ammoRoundSub": "Hull",
+    "ammoChain": "[2] Chain",
+    "ammoChainSub": "Sails",
+    "ammoGrape": "[3] Grape",
+    "ammoGrapeSub": "Crew",
+    "salvo": "[4] Salvo",
+    "repair": "[5] Patch",
+    "spyglass": "Spyglass",
+    "maneuvers": "Tactics",
+    "salute": "[J] Salute",
+    "saluteSub": "Honor Volley",
+    "fleetLabel": "Fleet:",
+    "freeCaptain": "Free Captain",
+    "tipsBtn": "Keys",
+    "controlsHintText": "[W/S] Sails • [A/D] Rudder • [Q/E] Broadside • [C] Cruise/Combat • [Z] Spyglass • [I] Ship • [M] Chart • [L] Logbook • [O / Wheel] Camera"
+  },
+  "modals": {
+    "closeEsc": "Close (Esc)",
+    "setSailEsc": "Set Sail (Esc)",
+    "leaveTableEsc": "Leave Table (Esc)",
+    "shipInvTitle": "Ship, Officers, Modifiers & Inventory",
+    "mpTitle": "Multiplayer & Arena Lobby",
+    "optionsTitle": "Options",
+    "logbookTitle": "Captain's Logbook",
+    "enclaveTitle": "Ghost Pirate Enclave",
+    "villageTitle": "Fishing Village",
+    "talkTitle": "Hail Ship",
+    "boardingTitle": "Tactical 2.5D Boarding!",
+    "exploreTitle": "Shore Party & Treasure Hunt",
+    "hideoutTitle": "Pirate Colony",
+    "mapTitle": "Caribbean Sea Chart (1714)",
+    "confirmTitle": "Confirm Decision",
+    "confirmYes": "Confirm",
+    "confirmCancel": "Cancel"
+  },
+  "knobeln": {
+    "title": "Sailor's Bones (Cup & Dice)",
+    "ghostTitle": "Cursed Sailor's Bones (Barnacles & Dice)",
+    "rules": "Rules: 1 = 100 | 5 = 50 | Three-of-a-Kind = Pip×100 (1s = 1000) | 3 Pairs = 1000 | Straight 1–6 = 1500. Zero hits = SUNKEN!",
+    "bustStamp": "SUNKEN!",
+    "bustSub": "No scoring dice in this throw!",
+    "bustMsg": "SUNKEN! Not a single scoring die ({rolls}) – your round points wash overboard!",
+    "winMsg": "VICTORY! You sweep +{gold} G from the oak table ({playerScore} : {aiScore})!{extra}",
+    "loseMsg": "DEFEAT! {opponent} reaches {aiScore} pts ({summary}) and claims the pot (-{bet} G)!{extra}"
+  },
+  "bottle": {
+    "title": "Drifting Message in a Bottle Recovered!",
+    "spottedLog": "Lookout spots a green glint in the swell ahead – a sealed bottle message is drifting at sea!",
+    "ignoredLog": "You coldly ignored the distress note in the bottle – your crew mutters darkly (-5 Reputation)!"
+  },
+  "cabins": {
+    "title": "Quarterdeck Refit: Extra Officer Cabins ({current} / {max} Cabins)",
+    "builtLog": "Quarterdeck expanded: Officer Cabin #{num} built (-{crew} Crew Max Crew, -{cargo} Cargo)!",
+    "dismantledLog": "Extra officer cabin dismantled (+{crew} Crew Max Crew & +{cargo} Cargo restored)!"
+  },
+  "menu": {
+    "worldSection": "Singleplayer (World)",
+    "worldRealistic": "Historical Caribbean 1714",
+    "worldMyth": "Tall Tales & Sea Myths",
+    "sandboxOn": "Sandbox Shrine (ON • Titles paused)",
+    "sandboxOff": "Sandbox Shrine (OFF)",
+    "saveSection": "Captain's Dossier & Saves",
+    "resumeBtn": "Resume Current Voyage",
+    "loadSaveBtn": "Load / Save Game",
+    "loadOnlyBtn": "Load Game",
+    "newVoyageBtn": "EMBARK ON NEW VOYAGE",
+    "optionsBtn": "Options & Language"
+  },
+  "options": {
+    "camLabel": "Camera Perspective [Key O]",
+    "camPreset0": "Standard 2.5D View (38°)",
+    "camPreset1": "Low Horizon View (32°)",
+    "camPreset2": "High Tactical View (51°)",
+    "camOrbit": "Free 360° Orbit ({deg}°)",
+    "lodLabel": "Render Distance & Detail (LOD)",
+    "lodCompact": "Compact (Max FPS)",
+    "lodBalanced": "Balanced (Default)",
+    "lodUltra": "Ultra Horizon",
+    "fpsLabel": "Live FPS & Frametime Overlay [F3]",
+    "fpsOn": "Active (Top-left overlay)",
+    "fpsOff": "Hidden"
+  },
+  "port": {
+    "backToHarbor": "Back to Harbor Panorama",
+    "shipyardTitle": "Shipyard & Drydock",
+    "armoryTitle": "Gun Foundry & Armory",
+    "marketTitle": "Colonial Trading Post",
+    "tavernTitle": "Harbor Tavern & Explorer's Guild",
+    "govPiratesTitle": "Brethren Council Hall",
+    "govCrownTitle": "Governor's Residence",
+    "setSailBtn": "Weigh Anchor & Set Sail",
+    "leaveLandGate": "Exit Town via Land Gate",
+    "clickHintDay": "Click directly on any building in the harbor painting to enter • Day in Port",
+    "clickHintNight": "Click directly on any building in the harbor painting to enter • Night in Port"
+  },
+  "logbook": {
+    "tabChronicle": "Chronicle",
+    "tabEmpire": "Empire ({ports} / {convoys} Schiffe)",
+    "tabTitles": "Titles ({unlocked}/{total})",
+    "tabGuild": "Guild & Relics",
+    "tabStats": "Battle Stats",
+    "tabRep": "Rep & Ledger",
+    "tabTrade": "Ports"
+  },
+  "data": {
+    "ship_sloop": {
+      "name": "Corsair Sloop",
+      "roleTag": "Light Raider"
+    },
+    "ship_brigantine": {
+      "name": "Storm Brigantine",
+      "roleTag": "Fast Privateer"
+    },
+    "ship_flute": {
+      "name": "Dutch Merchant Fluyt",
+      "roleTag": "Bulk Freighter"
+    },
+    "ship_corvette": {
+      "name": "Swift Corvette",
+      "roleTag": "Hunter Cruiser"
+    },
+    "ship_frigate": {
+      "name": "Heavy Frigate",
+      "roleTag": "Line Frigate"
+    },
+    "ship_galleon": {
+      "name": "Armored Galleon",
+      "roleTag": "Treasure Galleon"
+    },
+    "ship_manowar": {
+      "name": "1st-Rate Ship of the Line",
+      "roleTag": "Three-Decker Man-o'-War"
+    },
+    "ship_ghostship": {
+      "name": "Cursed Ghost Ship",
+      "roleTag": "Mythic Spectral Flagship"
+    },
+    "ship_phantom_sloop": {
+      "name": "Ghost Brigantine \"Mist-Wraith\"",
+      "roleTag": "Spectral Stalker"
+    },
+    "ship_dread_dutchman": {
+      "name": "Ghost Galleon \"Flying Soul-Reaper\"",
+      "roleTag": "Cursed Sea Fortress"
+    },
+    "england": {
+      "name": "Kingdom of Great Britain",
+      "short": "Great Britain",
+      "desc": "Disciplined Royal Navy after the Act of Union (1707), strong around Jamaica, Antigua and Barbados.",
+      "perkDesc": "Bonus: +10% cannon damage & -12% shipyard costs in British ports. Penalty: -10% cargo space & hostile to Spain/Pirates."
+    },
+    "spain": {
+      "name": "Spanish Empire",
+      "short": "Spain",
+      "desc": "Commands the Main, Cuba and the 1714 Silver Fleets with vast cargo holds.",
+      "perkDesc": "Bonus: +20% cargo capacity & +8% trade prices. Penalty: -6% sailing speed."
+    },
+    "france": {
+      "name": "Kingdom of France",
+      "short": "France",
+      "desc": "Fast, agile corvettes and frigates around Saint-Domingue, Guadeloupe and Martinique.",
+      "perkDesc": "Bonus: +9% sailing speed & +8% rudder agility. Penalty: -16 Max Hull HP."
+    },
+    "netherlands": {
+      "name": "Dutch Republic (WIC)",
+      "short": "Netherlands",
+      "desc": "Wealthy West India Company merchants on Curaçao and Nieuw Middelburg sailing capacious fluyts.",
+      "perkDesc": "Bonus: +14% trade prices, +15 cargo & -15% upgrade costs. Penalty: -6% boarding melee."
+    },
+    "denmark": {
+      "name": "Denmark-Norway",
+      "short": "Denmark",
+      "desc": "Fortified free ports of the Danish West India Company around St. Thomas built of heavy Nordic oak.",
+      "perkDesc": "Bonus: +55 Max Hull HP, +8% reload speed & neutral trade access. Penalty: -5% top speed."
+    },
+    "pirates": {
+      "name": "Republic of Pirates (Flying Gang)",
+      "short": "Pirates",
+      "desc": "1714 Brethren under Hornigold, Vane & Bonny in Nassau and Tortuga. Massive boarding crews!",
+      "perkDesc": "Bonus: +14% boarding melee, +12 Max Crew & +14% plunder. Penalty: -10% colonial trade prices."
+    },
+    "rank_0": {
+      "name": "Unknown Sailor"
+    },
+    "rank_1": {
+      "name": "Privateer"
+    },
+    "rank_2": {
+      "name": "Naval Lieutenant"
+    },
+    "rank_3": {
+      "name": "Post-Captain"
+    },
+    "rank_4": {
+      "name": "Commodore"
+    },
+    "rank_5": {
+      "name": "Admiral of the Crown"
+    },
+    "role_prize_officer": {
+      "title": "Prize Officer & Escort Captain",
+      "roleDesc": "REQUIRED to command an escort ship! Boosts boarding melee & sailing speed."
+    },
+    "role_boatswain": {
+      "title": "Master Boatswain",
+      "roleDesc": "CREW EFFICIENCY: Your crew needs far fewer hands to work sails and guns!"
+    },
+    "role_gunner": {
+      "title": "Master Gunner",
+      "roleDesc": "Ordnance Master: Boosts reload & cannon damage, tightens spread & unlocks [4] Powder Salvo."
+    },
+    "role_carpenter": {
+      "title": "Ship's Carpenter",
+      "roleDesc": "Repairs hull at sea using Timber (), speeds up construction & unlocks [5] Emergency Patch."
+    },
+    "role_sailmaker": {
+      "title": "Sailmaker",
+      "roleDesc": "Mends torn sails at sea using Sailcloth () & increases sailing speed."
+    },
+    "role_shipwright": {
+      "title": "Master Shipwright",
+      "roleDesc": "CAN FOUND COLONIES! Boosts Max Hull HP, sea hull repair () & lowers shipyard costs."
+    },
+    "role_master_builder": {
+      "title": "Fortress & Colony Architect",
+      "roleDesc": "CAN FOUND COLONIES! Greatly speeds up colony construction, lowers build costs & reinforces hull."
+    },
+    "role_pilot": {
+      "title": "Coastal Pilot",
+      "roleDesc": "SHOAL & COMPASS PILOT: Reveals sandbanks, reefs & ocean currents on compass and cuts reef damage!"
+    },
+    "role_navigator": {
+      "title": "Navigator & Cartographer",
+      "roleDesc": "Charts the Sea Map [M] (incl. currents!), enables compass waypoints & boosts speed."
+    },
+    "role_helmsman": {
+      "title": "Master Helmsman",
+      "roleDesc": "Wheel Master: Improves rudder turn rate and maneuver speed in battle."
+    },
+    "role_lookout": {
+      "title": "Crow's Nest Lookout",
+      "roleDesc": "Eagle-eye aloft: Wide sight radius (even in fog!), faster spyglass scans & trap warnings."
+    },
+    "role_sharpshooter": {
+      "title": "Topman Sharpshooter",
+      "roleDesc": "Marksman in the fighting top: Boosts sight range, snipes enemy decks & raises shore loot."
+    },
+    "role_quartermaster": {
+      "title": "Quartermaster",
+      "roleDesc": "Increases cargo hold, crew efficiency, plunder & boarding melee, and shortens mode switch."
+    },
+    "role_merchant": {
+      "title": "Merchant Factor",
+      "roleDesc": "Improves trade prices & cargo hold and unlocks export/import intel across all ports!"
+    },
+    "role_surgeon": {
+      "title": "Ship's Surgeon",
+      "roleDesc": "Learned physician: Heavily reduces crew losses, heals wounded & guards against plague."
+    },
+    "role_barber": {
+      "title": "Barber-Surgeon",
+      "roleDesc": "Battlefield sawbones: Reduces combat crew casualties and tends the wounded."
+    },
+    "role_cook": {
+      "title": "Ship's Cook",
+      "roleDesc": "Clean galley: Cuts food consumption, boosts shore foraging & lifts crew morale."
+    },
+    "role_priest": {
+      "title": "Ship's Chaplain",
+      "roleDesc": "Blesses the crew (strong morale recovery, lower rum usage) & mediates ashore."
+    },
+    "role_rat_catcher": {
+      "title": "Rat Catcher",
+      "roleDesc": "Hunts bilge rats daily, protects food & cargo from spoilage and reduces disease risk!"
+    },
+    "upg_cannons": {
+      "name": "Expand Gun-Deck Ports (+2 Gun Slots)",
+      "desc": "+1 gunport on Port & Starboard"
+    },
+    "upg_reload": {
+      "name": "Gun-Crew Drill & Rammers",
+      "desc": "Reduces reload time of all broadside guns by 5%"
+    },
+    "upg_damage": {
+      "name": "Powder Magazine & Elevation Quoins",
+      "desc": "+3% bonus damage & +4% range"
+    },
+    "upg_sails": {
+      "name": "Reinforced Topgallant Rigging",
+      "desc": "+30 Max Sail HP & +3.5% top speed"
+    },
+    "upg_hull": {
+      "name": "Live-Oak Frames & Copper Sheathing",
+      "desc": "+65 Max Hull HP & stronger ramming impact"
+    },
+    "upg_cargo": {
+      "name": "Expand Hold & Berths",
+      "desc": "+14 cargo space & +6 Max Crew"
+    },
+    "ghost_hull": {
+      "name": "Ectoplasm Rot-Planks",
+      "desc": "+140 Max Hull HP/lvl, nocturnal hull regen & -35% storm damage!"
+    },
+    "ghost_sails": {
+      "name": "Mist-Shroud Sails",
+      "desc": "+10% upwind speed & spectral shimmer!"
+    },
+    "cur_antilles_south": {
+      "name": "South Antilles Current"
+    },
+    "cur_caribbean_main": {
+      "name": "Caribbean Main Current"
+    },
+    "cur_yucatan": {
+      "name": "Yucatán Current"
+    },
+    "cur_florida_gulf": {
+      "name": "Gulf Stream (Florida Strait)"
+    },
+    "cur_bahamas_drift": {
+      "name": "Bahamas Trade Drift"
+    },
+    "disc_blue_hole_1": {
+      "name": "Abyssal Sapphire Blue Hole"
+    },
+    "disc_blue_hole_2": {
+      "name": "Eye of the Sea-God Sinkhole"
+    },
+    "disc_whale_pod_1": {
+      "name": "Breaching Humpback Whale Pod"
+    },
+    "disc_whale_pod_2": {
+      "name": "Singing Grounds of Great Whales"
+    },
+    "disc_biolum_sea_1": {
+      "name": "Bioluminescent Plankton Basin"
+    },
+    "disc_biolum_sea_2": {
+      "name": "Glowing Spectral Plankton Bay"
+    },
+    "disc_coral_arch_1": {
+      "name": "Rainbow Barrier Coral Arch"
+    },
+    "disc_coral_arch_2": {
+      "name": "Sunken Brain-Coral Gardens"
+    },
+    "disc_coral_wall_3": {
+      "name": "Endless Barrier Drop-Off"
+    },
+    "disc_sea_turtles_1": {
+      "name": "Giant Sea Turtle Sandbank"
+    },
+    "disc_sea_turtles_2": {
+      "name": "Leatherback Turtle Passage"
+    },
+    "disc_sulfur_vent_1": {
+      "name": "Boiling Hydrothermal Sulfur Vent"
+    },
+    "disc_sulfur_vent_2": {
+      "name": "Steaming Volcanic Vent Shoal"
+    },
+    "disc_pearl_bank": {
+      "name": "Pristine Giant Clam & Pearl Bank"
+    },
+    "disc_manta_shoal": {
+      "name": "Swirling Giant Manta Shoal"
+    },
+    "disc_sunken_armada": {
+      "name": "1628 Silver Fleet Reef Graveyard"
+    },
+    "disc_emerald_trench": {
+      "name": "Bottomless Antilles Abyssal Trench"
+    },
+    "disc_ambergris_shoal": {
+      "name": "Floating Ambergris & Whale Drift"
+    },
+    "disc_flamingos_1": {
+      "name": "Scarlet Flamingo Lagoon"
+    },
+    "disc_flamingos_2": {
+      "name": "Roseate Spoonbill & Flamingo Colony"
+    },
+    "disc_salt_pans_1": {
+      "name": "Glistening Salt Pyramids & Pink Pans"
+    },
+    "disc_salt_pans_2": {
+      "name": "Crystal-White Coastal Salt Flats"
+    },
+    "disc_hulk_wreck_1": {
+      "name": "Sun-Bleached 16th-Century Galleon Ribs"
+    },
+    "disc_hulk_wreck_2": {
+      "name": "Beached Flagship Hulk in the Surf"
+    },
+    "disc_pitons_1": {
+      "name": "Twin Emerald Volcanic Sea Spires"
+    },
+    "disc_pitons_2": {
+      "name": "Granite Sea-Arch & Labyrinth"
+    },
+    "disc_manatees_1": {
+      "name": "Gentle Manatee Pod in Mangroves"
+    },
+    "disc_manatees_2": {
+      "name": "Siren-Manatee Freshwater Estuary"
+    },
+    "disc_macaws_1": {
+      "name": "Scarlet Macaw Limestone Cliffs"
+    },
+    "disc_macaws_2": {
+      "name": "Toucan & Emerald Parakeet Crags"
+    },
+    "disc_cliff_obs_1": {
+      "name": "Ancient Maya Cliffside Star-Tower"
+    },
+    "disc_cliff_obs_2": {
+      "name": "Weathered Taino Beacon Promontory"
+    },
+    "disc_buccaneer_anch_1": {
+      "name": "Giant Rusted Anchor of the Brethren"
+    },
+    "disc_buccaneer_anch_2": {
+      "name": "First Buccaneers Stone Monument"
+    },
+    "disc_blowhole_coast": {
+      "name": "Thundering Basalt Coastal Blowhole"
+    },
+    "disc_black_sand_bay": {
+      "name": "Steaming Obsidian Black-Sand Cove"
+    },
+    "disc_inl_falls_1": {
+      "name": "Thundering Three-Tier Emerald Falls"
+    },
+    "disc_inl_falls_2": {
+      "name": "Hidden Rainbow Veil Waterfall"
+    },
+    "disc_inl_falls_3": {
+      "name": "Twin Cataracts of Thunder River"
+    },
+    "disc_inl_volc_1": {
+      "name": "Glowing Magma Maw of the Cloud Peaks"
+    },
+    "disc_inl_volc_2": {
+      "name": "Boiling Volcanic Caldera Lake"
+    },
+    "disc_inl_mud_1": {
+      "name": "Bubbling Mud Volcanoes & Geysers"
+    },
+    "disc_inl_mud_2": {
+      "name": "Sulfur Terraces of Devil’s Mound"
+    },
+    "disc_inl_tepui_1": {
+      "name": "Misty Tabletop Mountain (Lost Tepui)"
+    },
+    "disc_inl_tepui_2": {
+      "name": "Unclimbed Sky-Pillar Mesa"
+    },
+    "disc_inl_cave_1": {
+      "name": "Amethyst & Crystal Stalactite Cavern"
+    },
+    "disc_inl_cave_2": {
+      "name": "Subterranean Karst Cathedral"
+    },
+    "disc_inl_cave_3": {
+      "name": "Glistening Selenite Crystal Grotto"
+    },
+    "disc_inl_fount_1": {
+      "name": "Golden Spring of Eternal Youth"
+    },
+    "disc_inl_fount_2": {
+      "name": "Sacred Sunlit Giant Cypress Grove"
+    },
+    "disc_inl_maya_1": {
+      "name": "Overgrown Stepped Sun-God Pyramid"
+    },
+    "disc_inl_maya_2": {
+      "name": "Lost Royal City of the Deep Jungle"
+    },
+    "disc_inl_maya_3": {
+      "name": "Mossy Temple of the Feathered Serpent"
+    },
+    "disc_inl_head_1": {
+      "name": "Colossal Basalt Head of Ancient Kings"
+    },
+    "disc_inl_head_2": {
+      "name": "Jade-Inlaid Monolith in the Cloud Fern"
+    },
+    "disc_inl_cenote_1": {
+      "name": "Sacred Turquoise Cenote & Gold Altar"
+    },
+    "disc_inl_cenote_2": {
+      "name": "Emerald Offering Lake of El Dorado"
+    },
+    "disc_inl_petro_1": {
+      "name": "Ochre Arawak Cave Petroglyphs"
+    },
+    "disc_inl_petro_2": {
+      "name": "Ancestral Star-Map Rock Sanctuary"
+    },
+    "disc_inl_tar_lake": {
+      "name": "Steaming Natural Pitch & Tar Lake"
+    },
+    "phen_waterspout": {
+      "name": "Phenomenon: Towering Ocean Waterspout"
+    },
+    "phen_catatumbo": {
+      "name": "Phenomenon: Eternal Purple Lightning Storm"
+    },
+    "phen_st_elmo": {
+      "name": "Phenomenon: Dancing St. Elmo’s Plasma Fire"
+    },
+    "phen_double_rainbow": {
+      "name": "Phenomenon: Golden Double Rainbow Sunburst"
+    },
+    "phen_baitball": {
+      "name": "Phenomenon: Silver Bait-Ball & Leaping Dolphins"
+    },
+    "phen_sargasso_mat": {
+      "name": "Phenomenon: Golden Sargasso & Jellyfish Drift"
+    },
+    "phen_pumice_eruption": {
+      "name": "Phenomenon: Boiling Undersea Pumice Eruption"
+    },
+    "phen_white_whale": {
+      "name": "Phenomenon: Legendary White Albino Sperm Whale"
+    },
+    "phen_monarch_swarm": {
+      "name": "Phenomenon: Millions of Migrating Monarchs"
+    },
+    "phen_meteor_crater": {
+      "name": "Phenomenon: Smoking Star-Iron Meteorite Crater"
+    },
+    "phen_red_tide": {
+      "name": "Phenomenon: Crimson Luminescent Algal Tide"
+    },
+    "phen_fata_morgana": {
+      "name": "Phenomenon: Shimmering Sea-Mirage Cathedral"
+    },
+    "title_pepper_sack": {
+      "title": "Merchant of the Antilles"
+    },
+    "title_merchant_prince": {
+      "title": "Merchant Prince of the Indies"
+    },
+    "title_jungle_smuggler": {
+      "title": "Jungle-Trail Smuggler"
+    },
+    "title_deck_stormer": {
+      "title": "Deck-Stormer"
+    },
+    "title_boarding_scourge": {
+      "title": "Scourge of the Planks"
+    },
+    "title_silver_bane": {
+      "title": "Bane of the Silver Fleet"
+    },
+    "title_brethren_lord": {
+      "title": "Corsair Lord"
+    },
+    "title_city_conqueror": {
+      "title": "Conqueror of Ports"
+    },
+    "title_crown_spain": {
+      "title": "Gran Almirante"
+    },
+    "title_crown_england": {
+      "title": "Lord High Admiral"
+    },
+    "title_crown_france": {
+      "title": "Marquis de la Mer"
+    },
+    "title_crown_netherlands": {
+      "title": "Director of the WIC"
+    },
+    "title_crown_denmark": {
+      "title": "Sea-Hero of the North"
+    },
+    "title_pathfinder": {
+      "title": "Pathfinder of the New World"
+    },
+    "title_master_cartographer": {
+      "title": "Grand Cartographer of 1714"
+    },
+    "title_eldorado_seeker": {
+      "title": "Treasure Master of El Dorado"
+    },
+    "title_jungle_walker": {
+      "title": "Walker of the Deep Jungle"
+    },
+    "food": {
+      "name": "Salt Beef & Ship Biscuit"
+    },
+    "rum": {
+      "name": "Jamaican & Caribbean Rum"
+    },
+    "medicine": {
+      "name": "Cinchona Bark & Limes"
+    },
+    "timber": {
+      "name": "Mahogany & Ship Timber"
+    },
+    "canvas": {
+      "name": "Sailcloth & Hemp Rigging"
+    },
+    "sugar": {
+      "name": "Molasses & Cane Sugar"
+    },
+    "cotton": {
+      "name": "Sea-Island Cotton"
+    },
+    "coffee": {
+      "name": "Antilles Highland Coffee"
+    },
+    "tobacco": {
+      "name": "Havana Leaf Tobacco"
+    },
+    "spices": {
+      "name": "Cocoa & Allspice"
+    },
+    "indigo": {
+      "name": "Royal Indigo & Logwood Dye"
+    },
+    "silk": {
+      "name": "East India Silk & Brocade"
+    },
+    "silver": {
+      "name": "Potosí Silver Bullion"
+    },
+    "cannon_6pdr": {
+      "name": "Cannon: 6-Pounder Iron Gun"
+    },
+    "cannon_12pdr": {
+      "name": "Cannon: 12-Pounder Culverin"
+    },
+    "cannon_18pdr": {
+      "name": "Cannon: 18-Pounder Bronze Gun"
+    },
+    "cannon_32pdr": {
+      "name": "Cannon: 32-Pounder Royal Cannon"
+    },
+    "cannon_ghost_18": {
+      "name": "Ghost Cannon: 18-Pounder Soulhowler"
+    },
+    "cannon_ghost_36": {
+      "name": "Ghost Cannon: 36-Pounder Abyssal Maw"
+    },
+    "abyssal_wrath": {
+      "name": "Abyssal Wrath",
+      "desc": "+18% Cannon Damage & +20% Plunder"
+    },
+    "dread_chill": {
+      "name": "Graveyard Chill",
+      "desc": "-0.55 Morale Regen & -18% Trade Prices"
+    },
+    "phantom_gale": {
+      "name": "Phantom Gale",
+      "desc": "+14% Speed & +14% Turn"
+    },
+    "rotting_stores": {
+      "name": "Blighted Hold",
+      "desc": "+35% Food Usage & -25% Disease Resist"
+    },
+    "hellfire_barrage": {
+      "name": "Relentless Bone-Hands",
+      "desc": "+16% Reload & +15% Range"
+    },
+    "soul_toll": {
+      "name": "Blood Toll",
+      "desc": "-65 Hull HP & +25% Crew Loss"
+    },
+    "undying_timbers": {
+      "name": "Undying Driftwood",
+      "desc": "+90 Hull HP & +1.5 Sail Regen"
+    },
+    "barnacle_drag": {
+      "name": "Barnacle Crust",
+      "desc": "-12% Speed & -12% Turn"
+    },
+    "voodoo_ghost_form": {
+      "name": "Ritual of Baron Samedi: Become a Ghost Captain!",
+      "desc": "Spectral portrait, +20% duel power, plague immunity, +30 Hull HP & -35 Rep."
+    },
+    "voodoo_wind_loa": {
+      "name": "Breath of Agwé",
+      "desc": "+12% speed, +10% turn & night sail regen!"
+    },
+    "voodoo_soul_cannons": {
+      "name": "Loa Shot Curse",
+      "desc": "+12% cannon damage & 18% Green Ghost Fire chance!"
+    },
+    "voodoo_zombie_watch": {
+      "name": "Undead Deck Watch",
+      "desc": "+25% crew efficiency, -30% losses, +15 Max Crew & -25% food usage."
+    },
+    "bp_skull_cove": {
+      "name": "Skull Cove (North Bahamas)"
+    },
+    "bp_bimini": {
+      "name": "West Bimini Cove"
+    },
+    "bp_abaco_north": {
+      "name": "Abaco Storm Bluff"
+    },
+    "bp_florida_bay": {
+      "name": "Florida Mangrove Anchorage"
+    },
+    "bp_cape_sable": {
+      "name": "Cape Sable Lagoon"
+    },
+    "bp_cuba_west": {
+      "name": "San Antonio Smuggler Bay"
+    },
+    "bp_cuba_north": {
+      "name": "Cayo Romano Atoll"
+    },
+    "bp_guantanamo": {
+      "name": "Hidden East Cuba Bay"
+    },
+    "bp_cayman_brac": {
+      "name": "Turtle Strand (Cayman)"
+    },
+    "bp_blue_lagoon": {
+      "name": "Blue Lagoon (East Jamaica)"
+    },
+    "bp_gonave": {
+      "name": "North Hispaniola Cape"
+    },
+    "bp_turks_caicos": {
+      "name": "Turks Salt Cay"
+    },
+    "bp_mona_passage": {
+      "name": "Mona Passage Cove"
+    },
+    "bp_virgin_gorda": {
+      "name": "Virgin Gorda Baths"
+    },
+    "bp_barbuda": {
+      "name": "Barbuda Reef Bay"
+    },
+    "bp_st_vincent": {
+      "name": "Volcano Cove (Grenadines)"
+    },
+    "bp_barbados_east": {
+      "name": "East Barbados Cliff"
+    },
+    "bp_paria_gulf": {
+      "name": "Dragon’s Mouth Cove"
+    },
+    "bp_tortuga_salada": {
+      "name": "Margarita Pearl Shoal"
+    },
+    "bp_aruba": {
+      "name": "Aruba Dune Cove"
+    },
+    "bp_honduras_cape": {
+      "name": "Honduras Corsair Estuary"
+    },
+    "bp_yucatan_north": {
+      "name": "Yucatán Flamingo Lagoon"
+    },
+    "fv_voodoo_bayou": {
+      "name": "Stilt Village of Bois-Caïman"
+    },
+    "site_florida": {
+      "name": "Florida Shipwreck Cove"
+    },
+    "site_yucatan": {
+      "name": "Sunken Maya Temple of Tulum"
+    },
+    "site_cuba": {
+      "name": "Isle of Youth Smuggler Cave"
+    },
+    "site_hispaniola": {
+      "name": "Abandoned Ghost Plantation of Samaná"
+    },
+    "site_curacao": {
+      "name": "Skull Lagoon off Curaçao"
+    },
+    "site_darien": {
+      "name": "Lost Conquistador Mine of Darién"
+    },
+    "site_mosquito": {
+      "name": "Dead Marshes of the Mosquito Coast"
+    },
+    "site_trin": {
+      "name": "Orinoco Delta Gold Gorge"
+    },
+    "site_puertorico": {
+      "name": "Inquisition Catacombs of Ponce"
+    },
+    "site_jamaica": {
+      "name": "Montego Blood Cove"
+    },
+    "site_antigua": {
+      "name": "Coral Wreck of the Royal Sovereign"
+    },
+    "site_keywest": {
+      "name": "Devil’s Reef of the Marquesas Keys"
+    },
+    "site_trinidad_isle": {
+      "name": "Pitch Lake of La Brea (Trinidad)"
+    },
+    "site_margarita": {
+      "name": "Royal Pearl Vault of Isla Margarita"
+    },
+    "site_andros_blue": {
+      "name": "Andros Tidal Grotto"
+    },
+    "site_eleuthera_reef": {
+      "name": "Glass Window Storm Bluffs (Eleuthera)"
+    },
+    "site_caicos_shoal": {
+      "name": "Caicos Silver Shoal"
+    },
+    "site_matanzas_cave": {
+      "name": "Matanzas Dripstone Catacombs"
+    },
+    "site_sierra_maestra": {
+      "name": "Royal Shaft of Sierra Maestra"
+    },
+    "site_tortuga_skull": {
+      "name": "Hangman’s Grotto of Tortuga"
+    },
+    "site_tiburon_crypt": {
+      "name": "Sunken Crypt of Cape Tiburon"
+    },
+    "site_blue_mountains": {
+      "name": "Mist Gorge of the Blue Mountains"
+    },
+    "site_cayman_grotto": {
+      "name": "Black Coral Grotto of Cayman"
+    },
+    "site_campeche_maya": {
+      "name": "Jaguar Temple of Laguna de Términos"
+    },
+    "site_roatan_cove": {
+      "name": "Roatán Corsair Crag"
+    },
+    "site_providencia_pk": {
+      "name": "Morgan’s Devil Peak (San Andrés)"
+    },
+    "site_santa_marta": {
+      "name": "Emerald Gorge of Sierra Nevada"
+    },
+    "site_coro_dunes": {
+      "name": "Sand-Buried Crypt of Coro"
+    },
+    "site_soufriere_pit": {
+      "name": "Sulfur Pit of La Soufrière"
+    },
+    "site_pitons_vault": {
+      "name": "Twin Pitons Smuggler Vault"
+    },
+    "site_leg_ubilla": {
+      "name": "Legendary Silver Fleet Flagship Grave"
+    },
+    "site_leg_tikal_coast": {
+      "name": "Forbidden Golden Pyramid of Xibalbá"
+    },
+    "site_leg_inquisitor": {
+      "name": "Grand Inquisitor’s Secret Vault"
+    },
+    "site_leg_eldorado": {
+      "name": "Sealed Royal Chamber of El Dorado"
+    }
+  },
+  "tactics": {
+    "bowRake": "BOW RAKE! -{dmg}",
+    "sternRake": "STERN RAKE! -{dmg}",
+    "rudderJammed": "RUDDER JAMMED!",
+    "mastSnapped": "DISMASTED!",
+    "mastRepaired": "Jury-rigged mast raised!",
+    "whiteFlagFloat": "STRIKES COLORS!",
+    "whiteFlagPrompt": "Accept Surrender: {name} [U]",
+    "smugglerExposed": "EXPOSED: Pirate Smuggler under False Colors!",
+    "draftLight": "Draft: Riding High (Light)",
+    "draftMedium": "Draft: Moderate Load",
+    "draftHeavy": "Draft: Deeply Laden (Rich Prize!)"
+  },
+  "surrender": {
+    "plea": "\"Quarter, Captain! Our ship is crippled – take our cargo and strongbox in exchange for safe passage!\"",
+    "acceptBtn": "Claim Prize & Ransom (+{gold} G{cargo}) – Let Them Sail",
+    "boardAnywayBtn": "No Quarter – Grapple & Board!",
+    "acceptedLog": "\"{ship}\" struck colors at sea and handed over +{gold} G{cargo} without bloodshed!"
+  },
+  "respec": {
+    "confirmExclTitle": "Lock In Exclusive Doctrine?",
+    "confirmExclBody": "Unlocking <strong>{chosen}</strong> permanently locks out its counterpart <strong>{blocked}</strong> (until reset at a Governor's Palace).<br><br>Confirm this specialization?",
+    "govCardTitle": "Admiralty War College: Reset Doctrines & Skilltrees",
+    "govCardDesc": "Refunds all spent Captain Perks and all Skilltree points (Captain & Officers) so you can respec freely.",
+    "govBtn": "Respec Doctrines & Skilltrees"
+  },
+  "spyglass": {
+    "tier0Badge": "Naked Eye (Basic Optics)",
+    "tier1Badge": "Lookout Lv.1 (Hull & Class Intel)",
+    "tier2Badge": "Lookout Lv.2 (Ordnance & Cargo Type)",
+    "tier3Badge": "Master Lookout Lv.{lvl} (Full Reconnaissance!)",
+    "hintUpgrade": "Hire & level up a Lookout or Sharpshooter for deeper target intel!",
+    "gunsApprox": "~{min}–{max} Guns",
+    "gunsExact": "{cnt} Guns",
+    "crewVague": "Crew: {est}",
+    "crewSmall": "Small Crew (<35)",
+    "crewMed": "Medium Crew (35–80)",
+    "crewLarge": "Heavy Crew (80+)",
+    "condIntact": "Hull Intact",
+    "condDamaged": "Hull Damaged",
+    "condCrippled": "Crippled!",
+    "cargoUnknown": "Cargo: Unknown (Requires Lookout Lv.2+)",
+    "cargoTypeOnly": "Main Cargo: {good} (Exact qty at Lv.3+)",
+    "cargoExact": "Cargo: {good} ({qty} units) • Strongbox: {gold} G",
+    "controlsIdle": "Wheel: Zoom (1.8×–5.2×) • Wide Aperture • [Z / Esc] Lower"
+  },
+  "makeshift": {
+    "btnStart": "[5] Jury-Rig",
+    "btnSubReady": "Up to 25% (Halt)",
+    "btnCancel": "[5] Cancel!",
+    "btnSubActive": "Hove-to...",
+    "btnSubCapped": "Max 25%",
+    "startLog": "Ship hove-to! Crew is slowly jury-rigging hull & sails up to 25% (Immobilized – press [5] or [W] to cancel).",
+    "cancelLog": "Jury-rig repair aborted – hands back to the braces!",
+    "doneLog": "Jury-rigging complete (25% Hull & Sails restored) – your ship is seaworthy again!",
+    "hitInterruptLog": "Direct hit! Jury-rigging interrupted!",
+    "floatLabel": "Jury-Rigging ({pct}%) – [5/W] Cancel"
+  },
+  "expedition": {
+    "warn2Days": "DISPATCH: {faction} is assembling a punitive squadron ({ships} warships) against your harbor \"{harbor}\"! Arrival in ~2 days!",
+    "warn1Day": "SCOUT REPORT: The {faction} siege squadron will reach \"{harbor}\" in less than 1 day!",
+    "arrived": "SIEGE! The {faction} punitive squadron ({ships} warships) has arrived off \"{harbor}\" and opened fire!",
+    "repelled": "VICTORY AT \"{harbor}\"! The punitive squadron was shattered (+{gold} G war spoils & +45 XP)!",
+    "sacked": "\"{harbor}\" PLUNDERED! With the bastion down, the {faction} squadron seized {gold} G from your vault and withdrew!",
+    "empireWarnBadge": "Siege Fleet ({faction}) in {hours}h!",
+    "empireActiveBadge": "UNDER SIEGE ({left} ships)!",
+    "mapWarnTag": "Punitive Fleet ({hours}h)",
+    "mapSiegeTag": "UNDER SIEGE!"
+  },
+  "highStakes": {
+    "mapFragBonus": "(+1 torn Treasure Map Fragment won from the Blood-Gold pot: {cur}/3!)",
+    "mapFullBonus": "(3/3 Map Fragments complete – Treasure Site \"{site}\" charted on [M]!)",
+    "silverRouteBonus": "(Secret Silver Fleet route marked on [M]!)",
+    "stakeHint": "Blood-Gold Side Pot: Chance to win Map Fragments & Silver Fleet routes on wins ≥ 250 G!"
+  }
+}

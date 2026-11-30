@@ -1,0 +1,1473 @@
+{
+  "meta": {
+    "code": "de",
+    "name": "Deutsch",
+    "flag": "DE"
+  },
+  "langLabel": "Spielsprache / Language",
+  "soundLabel": "Gefechts- & UI-Effekte",
+  "soundMute": "Stummgeschaltet (Klicken zum Aktivieren)",
+  "soundUnmute": "Aktiviert (Klicken zum Stummschalten)",
+  "ambientLabel": "Meeresrauschen & Hafen-Atmosphäre",
+  "ambientMute": "Stummgeschaltet (Klicken zum Aktivieren)",
+  "ambientUnmute": "Aktiviert (Klicken zum Stummschalten)",
+  "tipsLabel": "Tasten- & Steuerungshilfe unten",
+  "tipsShow": "Eingeblendet",
+  "tipsHide": "Ausgeblendet",
+  "saveSlotsTitle": "Spielstände (Speichern & Laden)",
+  "emptySlot": "Leerer Speicherplatz",
+  "saveBtn": "Speichern",
+  "loadBtn": "Laden",
+  "mpSectionLabel": "Mehrspieler & Liga-Arena",
+  "mpOpenWorld": "Offene Karibik (1–4 Koop)",
+  "mpDeathmatch": "Freies Seegefecht (Skirmish)",
+  "mpLeaguePvp": "Gewertete Liga (1v1 / 2v2)",
+  "abandonMissionBtn": "Auftrag aufgeben",
+  "activeBadge": "Aktiv",
+  "boardingProtected": "Entergefecht aktiv (Geschützt)",
+  "broadside": "[N] Breitseite",
+  "broadsideSub": "Volle Salve",
+  "singleFire": "[N] Einzel",
+  "singleSub": "Gezielt",
+  "combatMode": "[C] Gefecht",
+  "combatSub": "Rohre bereit",
+  "travelMode": "[C] Reise",
+  "travelSub": "+18% Tempo",
+  "buyTab": "Einkauf",
+  "sellTab": "Verkauf",
+  "fullLoad": "Max",
+  "ghostFireWarn": "SEELENFEUER AN BORD! [X]",
+  "noDisguise": "Echt",
+  "ownFlag": "Eigene Flagge",
+  "quickSupply": "Schnell-Proviant",
+  "renameShipBtn": "Umbenennen",
+  "reputationLabel": "Ruf",
+  "rowboatCoastPrompt": "Beiboot / Landgang [G]",
+  "waitUntilBtn": "Warten",
+  "waypointClickHint": "Klicke auf die Seekarte, um einen Kompass-Wegpunkt zu setzen (Rechtsklick = Löschen).",
+  "whirlpoolWarn": "MAHLSTROM-SOG!",
+  "hud": {
+    "hull": "Rumpf:",
+    "sail": "Segel:",
+    "crew": "Crew:",
+    "morale": "Moral:",
+    "portSide": "Backbord (Q)",
+    "stbdSide": "Steuerbord (E)",
+    "ammoRound": "[1] Voll",
+    "ammoRoundSub": "Rumpf",
+    "ammoChain": "[2] Kette",
+    "ammoChainSub": "Segel",
+    "ammoGrape": "[3] Schrot",
+    "ammoGrapeSub": "Nahkampf",
+    "salvo": "[4] Salve",
+    "repair": "[5] Not-Rep.",
+    "spyglass": "Fernglas",
+    "maneuvers": "Manöver",
+    "salute": "[J] Salut",
+    "saluteSub": "Ehrensalve",
+    "fleetLabel": "Flotte:",
+    "freeCaptain": "Freier Kapitän",
+    "tipsBtn": "Tipps",
+    "controlsHintText": "[W/S] Segel • [A/D] Ruder • [Q/E] Breitseite • [C] Reise/Gefecht • [Z] Fernglas • [I] Schiff • [M] Karte • [L] Logbuch • [O / Mausrad] Kamera"
+  },
+  "modals": {
+    "closeEsc": "Schließen (Esc)",
+    "setSailEsc": "Segel setzen (Esc)",
+    "leaveTableEsc": "Tisch verlassen (Esc)",
+    "shipInvTitle": "Schiff, Offiziere, Boni & Inventar",
+    "mpTitle": "Mehrspieler & Arena-Auswahl",
+    "optionsTitle": "Optionen",
+    "logbookTitle": "Kapitäns-Logbuch",
+    "enclaveTitle": "Geisterpiraten-Enklave",
+    "villageTitle": "Fischerdorf",
+    "talkTitle": "Unterhaltung",
+    "boardingTitle": "Taktisches 2.5D-Gefecht!",
+    "exploreTitle": "Landgang & Schatzsuche",
+    "hideoutTitle": "Kolonie-Basis",
+    "mapTitle": "Seekarte der Karibik (1714)",
+    "confirmTitle": "Entscheidung bestätigen",
+    "confirmYes": "Bestätigen",
+    "confirmCancel": "Abbrechen"
+  },
+  "knobeln": {
+    "title": "Seemanns-Knobeln (Becher & Knochen)",
+    "ghostTitle": "Verfluchtes Seemanns-Knobeln (Seepocken & Knochen)",
+    "rules": "Regeln: 1 = 100 | 5 = 50 | Drilling = Auge×100 (1er = 1000) | 3 Paare = 1000 | Straße 1–6 = 1500. Kein Treffer = ABGESOFFEN!",
+    "bustStamp": "ABGESOFFEN!",
+    "bustSub": "Kein einziger Treffer im Wurf!",
+    "bustMsg": "ABGESOFFEN! Kein einziger Treffer im Wurf ({rolls}) – deine Rundenpunkte gehen über Bord!",
+    "winMsg": "TISCHSIEG! Du streichst +{gold} G ein ({playerScore} : {aiScore})!{extra}",
+    "loseMsg": "NIEDERLAGE! {opponent} erreicht {aiScore} Pkt ({summary}) und räumt den Pot ab (-{bet} G)!{extra}"
+  },
+  "bottle": {
+    "title": "Treibende Flaschenpost geborgen!",
+    "spottedLog": "Der Ausguck meldet ein Glitzern in den Wellen voraus – eine versiegelte Flaschenpost treibt im Meer!",
+    "ignoredLog": "Hilferuf aus der Flaschenpost kaltblütig ignoriert – deine Mannschaft murrt über die hartherzige Entscheidung (-5 Ruf)!"
+  },
+  "cabins": {
+    "title": "Achterkastell-Ausbau: Zusätzliche Offizierskajüten ({current} / {max} Kajüten)",
+    "builtLog": "Achterkastell ausgebaut: Offizierskajüte #{num} gezimmert (-{crew} Crew Max-Crew, -{cargo} Laderaum)!",
+    "dismantledLog": "Zusatz-Offizierskajüte rückgebaut (+{crew} Crew Max-Crew & +{cargo} Frachtraum zurückgewonnen)!"
+  },
+  "menu": {
+    "worldSection": "Einzelspieler (Welt)",
+    "worldRealistic": "Historische Karibik 1714",
+    "worldMyth": "Seemannsgarn",
+    "sandboxOn": "Sandbox-Schrein (AN • keine Titel)",
+    "sandboxOff": "Sandbox-Schrein (AUS)",
+    "saveSection": "Kapitäns-Akte & Spielstand",
+    "resumeBtn": "Laufendes Spiel fortsetzen",
+    "loadSaveBtn": "Spiel laden / Speichern",
+    "loadOnlyBtn": "Spiel laden",
+    "newVoyageBtn": "NEUE KAPERFAHRT BEGINNEN",
+    "optionsBtn": "Optionen & Sprache"
+  },
+  "options": {
+    "camLabel": "Kamera-Perspektive [Taste O]",
+    "camPreset0": "Standard-2.5D-Sicht (38°)",
+    "camPreset1": "Flache Horizont-Sicht (32°)",
+    "camPreset2": "Steile Taktik-Sicht (51°)",
+    "camOrbit": "Freier 360°-Orbit ({deg}°)",
+    "lodLabel": "Renderdistanz & Detailgrad (LOD)",
+    "lodCompact": "Kompakt (Max. FPS)",
+    "lodBalanced": "Ausgewogen (Standard)",
+    "lodUltra": "Weitsicht Ultra",
+    "fpsLabel": "Live-FPS & Framezeit-Anzeige [F3]",
+    "fpsOn": "Aktiv (Oben links eingeblendet)",
+    "fpsOff": "Ausgeblendet"
+  },
+  "port": {
+    "backToHarbor": "Zurück zur Hafenansicht",
+    "shipyardTitle": "Schiffswerft & Trockendock",
+    "armoryTitle": "Geschützgießerei & Rüstkammer",
+    "marketTitle": "Koloniales Handelskontor",
+    "tavernTitle": "Hafenschenke & Entdecker-Gilde",
+    "govPiratesTitle": "Ratshalle der Freibeuter",
+    "govCrownTitle": "Residenz des Gouverneurs",
+    "setSailBtn": "Anker lichten & Auslaufen",
+    "leaveLandGate": "Stadt durchs Landtor verlassen",
+    "clickHintDay": "Klicke direkt auf ein Gebäude im Hafenbild, um es zu betreten • Tag im Hafen",
+    "clickHintNight": "Klicke direkt auf ein Gebäude im Hafenbild, um es zu betreten • Nacht im Hafen"
+  },
+  "logbook": {
+    "tabChronicle": "Chronik",
+    "tabEmpire": "Imperium ({ports} / {convoys} Schiffe)",
+    "tabTitles": "Ruhmestitel ({unlocked}/{total})",
+    "tabGuild": "Gilde & Chronik",
+    "tabStats": "Statistik",
+    "tabRep": "Ruf & Bilanz",
+    "tabTrade": "Häfen"
+  },
+  "data": {
+    "ship_sloop": {
+      "name": "Korsaren-Schaluppe",
+      "roleTag": "Leichter Jäger"
+    },
+    "ship_brigantine": {
+      "name": "Sturm-Brigantine",
+      "roleTag": "Schnell-Kaperer"
+    },
+    "ship_flute": {
+      "name": "Niederländische Handels-Fleute",
+      "roleTag": "Großraum-Frachter"
+    },
+    "ship_corvette": {
+      "name": "Schnelle Korvette",
+      "roleTag": "Jagd-Kreuzer"
+    },
+    "ship_frigate": {
+      "name": "Kriegs-Fregatte",
+      "roleTag": "Linien-Fregatte"
+    },
+    "ship_galleon": {
+      "name": "Schwere Galeone",
+      "roleTag": "Gepanzerte Schatzgaleone"
+    },
+    "ship_manowar": {
+      "name": "Linienschiff 1. Ranges",
+      "roleTag": "Dreidecker-Schlachtschiff"
+    },
+    "ship_ghostship": {
+      "name": "Verfluchtes Geisterschiff",
+      "roleTag": "Mythisches Flaggschiff"
+    },
+    "ship_phantom_sloop": {
+      "name": "Geister-Brigantine \"Nebelgespenst\"",
+      "roleTag": "Spektral-Jäger"
+    },
+    "ship_dread_dutchman": {
+      "name": "Geister-Galeone \"Fliegender Seelenfänger\"",
+      "roleTag": "Verfluchte Seefestung"
+    },
+    "england": {
+      "name": "Königreich Großbritannien",
+      "short": "Großbritannien",
+      "desc": "Disziplinierte Royal Navy nach dem Act of Union (1707), stark um Jamaika, Antigua und Barbados.",
+      "perkDesc": "Vorteil: +10% Kanonenschaden & -12% Werftkosten in britischen Häfen. Nachteil: -10% Frachtraum & feindlich gegenüber Spanien/Piraten."
+    },
+    "spain": {
+      "name": "Spanisches Weltreich",
+      "short": "Spanien",
+      "desc": "Beherrscht das Festland, Kuba und die Silberflotten von 1714 mit riesigen Laderäumen.",
+      "perkDesc": "Vorteil: +20% Frachtraum & +8% Verkaufspreise für Silber/Handelswaren. Nachteil: -6% Segelgeschwindigkeit."
+    },
+    "france": {
+      "name": "Königreich Frankreich",
+      "short": "Frankreich",
+      "desc": "Schnelle, wendige Korvetten und Fregatten um Saint-Domingue, Guadeloupe und Martinique.",
+      "perkDesc": "Vorteil: +9% Segelgeschwindigkeit & +8% Ruder-Wendigkeit. Nachteil: -16 Max. Rumpf-HP."
+    },
+    "netherlands": {
+      "name": "Republik der Niederlande (WIC)",
+      "short": "Niederlande",
+      "desc": "Reiche Kaufleute der Westindien-Kompanie auf Curaçao, Nieuw Middelburg und dem Oranjestad-Atoll mit bauchigen Fleuten.",
+      "perkDesc": "Vorteil: +14% bessere Handelspreise, +15 Frachtraum & -15% Werft-Upgradekosten. Nachteil: -6% Enterkampf-Stärke."
+    },
+    "denmark": {
+      "name": "Dänemark-Norwegen",
+      "short": "Dänemark",
+      "desc": "Wehrhafte Freihäfen der Dänisch-Westindischen Kompanie um Charlotte Amalie und Christiansværn aus schwerer nordischer Eiche.",
+      "perkDesc": "Vorteil: +55 Max. Rumpf-HP, +8% Nachladetempo & neutraler Handelszugang. Nachteil: -5% Höchstgeschwindigkeit."
+    },
+    "pirates": {
+      "name": "Republik der Piraten (Flying Gang)",
+      "short": "Piraten",
+      "desc": "Freibeuter von 1714 unter Hornigold, Vane & Bonny in Nassau und Tortuga. Riesige Entermannschaften!",
+      "perkDesc": "Vorteil: +14% Enterkampf-Stärke, +12 Max. Crew & +14% Kaperbeute. Nachteil: -10% Kolonial-Handelspreise."
+    },
+    "rank_0": {
+      "name": "Unbekannter"
+    },
+    "rank_1": {
+      "name": "Kaperfahrer"
+    },
+    "rank_2": {
+      "name": "Leutnant zur See"
+    },
+    "rank_3": {
+      "name": "Fregattenkapitän"
+    },
+    "rank_4": {
+      "name": "Kommodore"
+    },
+    "rank_5": {
+      "name": "Admiral der Krone"
+    },
+    "role_prize_officer": {
+      "title": "Prisen-Offizier & Flottenkapitän",
+      "roleDesc": "ZWINGEND ERFORDERLICH als Kommandant für ein Begleitschiff! Verbessert Enterkampf & Segeltempo."
+    },
+    "role_boatswain": {
+      "title": "Oberbootsmann (Deckmeister)",
+      "roleDesc": "CREW-EFFEKTIVITÄT: Deine Mannschaft benötigt deutlich weniger Männer für Segelmanöver und Kanonen!"
+    },
+    "role_gunner": {
+      "title": "Oberkanonier",
+      "roleDesc": "Artillerie-Leiter: Erhöht Nachladetempo & Kanonenschaden, senkt Streuung & schaltet [4] Pulver-Salve frei."
+    },
+    "role_carpenter": {
+      "title": "Schiffszimmermann",
+      "roleDesc": "Repariert auf See den Rumpf mit Holz (), beschleunigt Baustellen & schaltet [5] Not-Reparatur frei."
+    },
+    "role_sailmaker": {
+      "title": "Segelflicker",
+      "roleDesc": "Repariert auf See beschädigte Segel mit Segeltuch () & erhöht das Segeltempo."
+    },
+    "role_shipwright": {
+      "title": "Schiffbaumeister",
+      "roleDesc": "KANN EIGENE BASEN GRÜNDEN! Stärkt Max. Rumpf-HP, See-Reparatur () & senkt Werftkosten."
+    },
+    "role_master_builder": {
+      "title": "Festungs- & Koloniebaumeister",
+      "roleDesc": "KANN EIGENE BASEN GRÜNDEN! Beschleunigt Basis-Baustellen stark, senkt Baukosten & stärkt Rumpf-HP."
+    },
+    "role_pilot": {
+      "title": "Küstenlotse",
+      "roleDesc": "UNTIEFEN- & KOMPASS-LOTSE: Zeigt Sandbänke, Riffe, Küstengefahren am Kompass & Meeresströmungen, senkt Riffschaden!"
+    },
+    "role_navigator": {
+      "title": "Navigator & Kartograph",
+      "roleDesc": "Zeichnet die Seekarte [M] (inkl. Meeresströmungen!), aktiviert Kompass-Wegpunkte & steigert das Tempo."
+    },
+    "role_helmsman": {
+      "title": "Steuermann",
+      "roleDesc": "Rudermeister: Verbessert Ruder-Wendigkeit und Geschwindigkeit in Gefechtsmanövern."
+    },
+    "role_lookout": {
+      "title": "Ausguck-Offizier",
+      "roleDesc": "Adlerauge im Krähennest: Hoher Sichtradius (auch bei Nebel!), schnellere Fernglas-Scans & Fallenwarnung."
+    },
+    "role_sharpshooter": {
+      "title": "Ausguck & Scharfschütze",
+      "roleDesc": "Musketen-Schütze im Mastkorb: Erhöht Sichtweite, feuert gezielt auf Feinde & steigert Landgang-Beute."
+    },
+    "role_quartermaster": {
+      "title": "Quartiermeister",
+      "roleDesc": "Erhöht Frachtraum, Crew-Effektivität, Kaperbeute sowie Enterkampf & verkürzt Rüstzeit."
+    },
+    "role_merchant": {
+      "title": "Fernhändler & Faktor",
+      "roleDesc": "Verbessert Handelspreise & Frachtraum und schaltet die Handels-Auskunft in allen Kontoren frei!"
+    },
+    "role_surgeon": {
+      "title": "Schiffschirurg",
+      "roleDesc": "Studierter Mediziner: Senkt Besatzungsverluste stark, heilt Verletzte & schützt vor Seuchen."
+    },
+    "role_barber": {
+      "title": "Feldscher",
+      "roleDesc": "Rauer Wundarzt: Reduziert Besatzungsverluste im Gefecht und versorgt Verletzte."
+    },
+    "role_cook": {
+      "title": "Schiffskoch (Smutje)",
+      "roleDesc": "Saubere Kombüse: Senkt Nahrungsverbrauch, erhöht Landgang-Vorräte & hebt die Moral."
+    },
+    "role_priest": {
+      "title": "Schiffspriester",
+      "roleDesc": "Segnet die Mannschaft (starke Moral-Erholung, geringerer Rumbedarf) & vermittelt bei Ureinwohnern."
+    },
+    "role_rat_catcher": {
+      "title": "Rattenfänger & Bilgenjäger",
+      "roleDesc": "Jagt Ratten in Bilge & Proviantkammer: Dezimiert täglich die Rattenpopulation, schützt Nahrung & Waren vor Fraß und senkt Seuchengefahr!"
+    },
+    "upg_cannons": {
+      "name": "Batteriedeck-Pforten erweitern (+2 Geschützplätze)",
+      "desc": "+1 Geschützpforte Backbord & Steuerbord"
+    },
+    "upg_reload": {
+      "name": "Geschützdrill & Ladeschützen",
+      "desc": "Verkürzt die Nachladezeit aller Bord- und Bugkanonen um 5%"
+    },
+    "upg_damage": {
+      "name": "Pulverkammer & Richtkeile optimieren",
+      "desc": "+3% Zusatzschaden & +4% Reichweite"
+    },
+    "upg_sails": {
+      "name": "Verstärkte Royal-Takelage",
+      "desc": "+30 Max. Segel-HP & +3.5% Höchstgeschwindigkeit"
+    },
+    "upg_hull": {
+      "name": "Eichenspanten & Kupferbeplankung",
+      "desc": "+65 Max. Rumpf-HP & höhere Rammstoß-Wucht"
+    },
+    "upg_cargo": {
+      "name": "Frachtraum & Quartiere erweitern",
+      "desc": "+14 Frachtraum & +6 Max. Besatzung"
+    },
+    "ghost_hull": {
+      "name": "Ektoplasma-Moderplanken",
+      "desc": "+140 Max. Rumpf-HP pro Stufe, regeneriert nachts Rumpf & -35% Sturmschaden!"
+    },
+    "ghost_sails": {
+      "name": "Nebelschleier-Fetzensegel",
+      "desc": "+10% Gegenwind-Tempo & Geisterschimmer!"
+    },
+    "cur_antilles_south": {
+      "name": "Südlicher Antillenstrom"
+    },
+    "cur_caribbean_main": {
+      "name": "Karibischer Hauptstrom"
+    },
+    "cur_yucatan": {
+      "name": "Yukatan-Strömung"
+    },
+    "cur_florida_gulf": {
+      "name": "Golfstrom (Floridastraße)"
+    },
+    "cur_bahamas_drift": {
+      "name": "Bahamas-Passatstrom"
+    },
+    "disc_blue_hole_1": {
+      "name": "Saphirblaues Tiefsee-Sinkloch (Blue Hole)"
+    },
+    "disc_blue_hole_2": {
+      "name": "Auge des Meeresgottes (Korallenschlund)"
+    },
+    "disc_whale_pod_1": {
+      "name": "Springende Buckelwal-Schule"
+    },
+    "disc_whale_pod_2": {
+      "name": "Gesangsgrund der großen Bartenwale"
+    },
+    "disc_biolum_sea_1": {
+      "name": "Nachtleuchtendes Meeresleuchten-Becken"
+    },
+    "disc_biolum_sea_2": {
+      "name": "Smaragdleuchtende Geisterbucht"
+    },
+    "disc_coral_arch_1": {
+      "name": "Regenbogen-Korallenbogen"
+    },
+    "disc_coral_arch_2": {
+      "name": "Versunkene Hirnkorallen-Gärten"
+    },
+    "disc_coral_wall_3": {
+      "name": "Steilwand des Endlosen Riffs"
+    },
+    "disc_sea_turtles_1": {
+      "name": "Riesenschildkröten-Sandbank"
+    },
+    "disc_sea_turtles_2": {
+      "name": "Smaragd-Lederschildkröten-Passage"
+    },
+    "disc_sulfur_vent_1": {
+      "name": "Brodelnde Unterwasser-Schwefelquelle"
+    },
+    "disc_sulfur_vent_2": {
+      "name": "Dampfende Schwarze Raucher-Untiefe"
+    },
+    "disc_pearl_bank": {
+      "name": "Unberührte Riesenmuschel- & Perlenbank"
+    },
+    "disc_manta_shoal": {
+      "name": "Kreisende Teufelsrochen-Untiefe"
+    },
+    "disc_sunken_armada": {
+      "name": "Riff-Friedhof der 1628er Silberflotte"
+    },
+    "disc_emerald_trench": {
+      "name": "Bodenloser Antillen-Tiefseegraben"
+    },
+    "disc_ambergris_shoal": {
+      "name": "Duftende Ambra- & Pottwal-Trift"
+    },
+    "disc_flamingos_1": {
+      "name": "Scharlachrote Flamingo-Lagune"
+    },
+    "disc_flamingos_2": {
+      "name": "Brutkolonie der Rosafarbenen Löffler"
+    },
+    "disc_salt_pans_1": {
+      "name": "Glitzernde Meersalz-Pyramiden & Rosa Becken"
+    },
+    "disc_salt_pans_2": {
+      "name": "Kristallweiße Salinen-Küste"
+    },
+    "disc_hulk_wreck_1": {
+      "name": "Ausgebleichtes Konquistadoren-Galeonengerippe"
+    },
+    "disc_hulk_wreck_2": {
+      "name": "Gestrandetes Flaggschiff im Brandungsriff"
+    },
+    "disc_pitons_1": {
+      "name": "Zwillings-Vulkannadeln (Grüne Pitons)"
+    },
+    "disc_pitons_2": {
+      "name": "Granit-Felsentor & Brandungsbögen"
+    },
+    "disc_manatees_1": {
+      "name": "Friedliche Seekuh-Herde im Mangrovenarm"
+    },
+    "disc_manatees_2": {
+      "name": "Süßwasser-Lagune der Sirenenkühe"
+    },
+    "disc_macaws_1": {
+      "name": "Kreischende Scharlach-Ara-Kalkklippen"
+    },
+    "disc_macaws_2": {
+      "name": "Tukan- & Smaragdsittich-Steilküste"
+    },
+    "disc_cliff_obs_1": {
+      "name": "Alter Maya-Klippen-Sternenturm"
+    },
+    "disc_cliff_obs_2": {
+      "name": "Verwitterter Taino-Feuerturm am Kap"
+    },
+    "disc_buccaneer_anch_1": {
+      "name": "Rostiger Riesenanker der Küstenbrüder"
+    },
+    "disc_buccaneer_anch_2": {
+      "name": "Kielhol-Monument der ersten Bukaniere"
+    },
+    "disc_blowhole_coast": {
+      "name": "Donnerndes Meeres-Blasloch im Basalt"
+    },
+    "disc_black_sand_bay": {
+      "name": "Dampfende Obsidian- & Schwarzsandbucht"
+    },
+    "disc_inl_falls_1": {
+      "name": "Donnernde dreistufige Smaragdkaskaden"
+    },
+    "disc_inl_falls_2": {
+      "name": "Verborgener Regenbogen-Schleierfall"
+    },
+    "disc_inl_falls_3": {
+      "name": "Zwillingsfälle des Donnernden Flusses"
+    },
+    "disc_inl_volc_1": {
+      "name": "Glühender Lava-Schlund im Nebelgebirge"
+    },
+    "disc_inl_volc_2": {
+      "name": "Kochender Kratersee in der Caldera"
+    },
+    "disc_inl_mud_1": {
+      "name": "Blubbernde Schlammvulkane & Geysire"
+    },
+    "disc_inl_mud_2": {
+      "name": "Schwefel-Terrassen des Teufelshügels"
+    },
+    "disc_inl_tepui_1": {
+      "name": "Nebel-Tafelberg der Verlorenen Welt (Tepui)"
+    },
+    "disc_inl_tepui_2": {
+      "name": "Unbestiegener Sandstein-Himmelspfeiler"
+    },
+    "disc_inl_cave_1": {
+      "name": "Amethyst- & Kristall-Tropfsteinhalle"
+    },
+    "disc_inl_cave_2": {
+      "name": "Unterirdischer Dom des Karst-Labyrinths"
+    },
+    "disc_inl_cave_3": {
+      "name": "Glitzernde Selenit-Schwertgrotte"
+    },
+    "disc_inl_fount_1": {
+      "name": "Goldschimmernde Quelle der Ewigen Jugend"
+    },
+    "disc_inl_fount_2": {
+      "name": "Heiliger Lichthain der Riesenzypressen"
+    },
+    "disc_inl_maya_1": {
+      "name": "Überwucherte Stufenpyramide des Sonnengottes"
+    },
+    "disc_inl_maya_2": {
+      "name": "Versunkene Königsstadt im Urwaldmeer"
+    },
+    "disc_inl_maya_3": {
+      "name": "Moosbedeckter Tempel der Gefiederten Schlange"
+    },
+    "disc_inl_head_1": {
+      "name": "Kolossaler Basaltkopf der Vorzeit-Könige"
+    },
+    "disc_inl_head_2": {
+      "name": "Jademasken-Monolith im Farnnebel"
+    },
+    "disc_inl_cenote_1": {
+      "name": "Heilige Türkis-Cenote mit Goldopfer-Altar"
+    },
+    "disc_inl_cenote_2": {
+      "name": "Smaragd-Opfersee des Goldenen Kaziken"
+    },
+    "disc_inl_petro_1": {
+      "name": "Leuchtende Ocker-Felsmalereien der Arawak"
+    },
+    "disc_inl_petro_2": {
+      "name": "Sternenkarte der Ahnenhöhle"
+    },
+    "disc_inl_tar_lake": {
+      "name": "Dampfender Naturasphalt- & Pechsee"
+    },
+    "phen_waterspout": {
+      "name": "Naturereignis: Tanzende Riesen-Wasserhose"
+    },
+    "phen_catatumbo": {
+      "name": "Naturereignis: Ewiges Purpur-Wetterleuchten"
+    },
+    "phen_st_elmo": {
+      "name": "Naturereignis: Elmsfeuer-Kugelblitze auf Treibgut"
+    },
+    "phen_double_rainbow": {
+      "name": "Naturereignis: Goldener Doppel-Regenbogenbruch"
+    },
+    "phen_baitball": {
+      "name": "Naturereignis: Silberner Fischwirbel & Delfinjagd"
+    },
+    "phen_sargasso_mat": {
+      "name": "Naturereignis: Goldene Sargasso-Leuchtquallen-Trift"
+    },
+    "phen_pumice_eruption": {
+      "name": "Naturereignis: Kochende Untersee-Bimsstein-Eruption"
+    },
+    "phen_white_whale": {
+      "name": "Naturereignis: Legendärer Weißer Albino-Pottwal"
+    },
+    "phen_monarch_swarm": {
+      "name": "Naturereignis: Goldene Millionen-Falterwolke"
+    },
+    "phen_meteor_crater": {
+      "name": "Naturereignis: Rauchender Sterneneisen-Meteorit"
+    },
+    "phen_red_tide": {
+      "name": "Naturereignis: Karminrote Leuchtalgen-Blüte"
+    },
+    "phen_fata_morgana": {
+      "name": "Naturereignis: Schimmernde Fata Morgana auf See"
+    },
+    "title_pepper_sack": {
+      "title": "Pfeffersack der Antillen"
+    },
+    "title_merchant_prince": {
+      "title": "Handelsfürst von Westindien"
+    },
+    "title_jungle_smuggler": {
+      "title": "Schattenpfad-Schmuggler"
+    },
+    "title_deck_stormer": {
+      "title": "Deckstürmer"
+    },
+    "title_boarding_scourge": {
+      "title": "Schrecken der Enterplanken"
+    },
+    "title_silver_bane": {
+      "title": "Bezwinger der Silberflotte"
+    },
+    "title_brethren_lord": {
+      "title": "Korsarenfürst"
+    },
+    "title_city_conqueror": {
+      "title": "Städtebezwinger der Karibik"
+    },
+    "title_crown_spain": {
+      "title": "Gran Almirante"
+    },
+    "title_crown_england": {
+      "title": "Lord High Admiral"
+    },
+    "title_crown_france": {
+      "title": "Marquis de la Mer"
+    },
+    "title_crown_netherlands": {
+      "title": "Bewindhebber der WIC"
+    },
+    "title_crown_denmark": {
+      "title": "Søhelt des Nordens"
+    },
+    "title_pathfinder": {
+      "title": "Pfadfinder der Neuen Welt"
+    },
+    "title_master_cartographer": {
+      "title": "Großkartograph von 1714"
+    },
+    "title_eldorado_seeker": {
+      "title": "Schatzmeister von El Dorado"
+    },
+    "title_jungle_walker": {
+      "title": "Herr des Dschungels"
+    },
+    "cannon_6pdr": {
+      "name": "6-Pfünder Eisenkanone",
+      "desc": "Leichtes Kurzstrecken-Eisengeschütz (78% Reichweite, flottes Nachladen). Frei in Gießereien erwerbbar."
+    },
+    "cannon_12pdr": {
+      "name": "12-Pfünder Feldschlange",
+      "desc": "Ausgewogene Marine-Kanone mittlerer Reichweite (94%). Erfordert Beitritt & Rang „Kaperfahrer“."
+    },
+    "cannon_18pdr": {
+      "name": "18-Pfünder Bronzekanone",
+      "desc": "Schweres Fregatten-Bronzegeschütz mit hoher Reichweite (112%). Erfordert Beitritt & „Leutnant zur See“."
+    },
+    "cannon_32pdr": {
+      "name": "32-Pfünder Königskartaune",
+      "desc": "Schwerste Linienschiff-Artillerie mit enormer Reichweite (130%)! Erfordert Beitritt & „Fregattenkapitän“."
+    },
+    "cannon_ghost_18": {
+      "name": "Geisterkanone: 18-Pfünder Seelenheuler",
+      "desc": "Geister-Enklave! Hohe Reichweite (116%) & 26% Chance auf Grünes Geisterfeuer!"
+    },
+    "cannon_ghost_36": {
+      "name": "Geisterkanone: 36-Pfünder Abyss-Schlund",
+      "desc": "Höllen-Artillerie mit gewaltiger Reichweite (136%) & 40% Chance auf Grünes Geisterfeuer!"
+    },
+    "food": {
+      "name": "Pökelfleisch & Schiffszwieback"
+    },
+    "rum": {
+      "name": "Jamaika- & Karibik-Rum"
+    },
+    "medicine": {
+      "name": "Chinarinde & Limetten"
+    },
+    "timber": {
+      "name": "Mahagoni & Schiffsholz"
+    },
+    "canvas": {
+      "name": "Segeltuch & Hanftauwerk"
+    },
+    "sugar": {
+      "name": "Melasse & Rohrzucker"
+    },
+    "cotton": {
+      "name": "Sea-Island-Baumwolle"
+    },
+    "coffee": {
+      "name": "Antillen-Hochlandkaffee"
+    },
+    "tobacco": {
+      "name": "Havanna-Blatttabak"
+    },
+    "spices": {
+      "name": "Kakao & Piment"
+    },
+    "indigo": {
+      "name": "Königs-Indigo & Campecheholz"
+    },
+    "silk": {
+      "name": "Ostindien-Seide & Brokat"
+    },
+    "silver": {
+      "name": "Potosí-Silberbarren"
+    },
+    "leather": {
+      "name": "Salzgegerbte Lederwämser",
+      "desc": "Schützt Matrosen vor Splittern und leichten Säbelhieben (+20% Verteidigung im Enterkampf & bei Schatzfallen)."
+    },
+    "cuirass": {
+      "name": "Spanische Brustpanzer & Morion",
+      "desc": "Geschmiedete Stahlkürasse für deine Entermannschaft (+45% Verteidigung im Enterkampf & bei Schatzfallen)."
+    },
+    "cutlass": {
+      "name": "Korsaren-Entermesser & Enterbeile",
+      "desc": "Schwere Klingen für den Sturmangriff an Deck (+25% Nahkampfschaden)."
+    },
+    "rapier": {
+      "name": "Toledo-Klingen & Halbpiken",
+      "desc": "Erstklassige Fechtwaffen und Enterpiken (+50% Nahkampfschaden)."
+    },
+    "pistol": {
+      "name": "Steinschlosspistolen-Gurt",
+      "desc": "Jeder Matrose trägt zwei geladene Pistolen für die erste Salve (+25% Fernkampfschaden)."
+    },
+    "musket": {
+      "name": "Marine-Musketen & Donnerbüchsen",
+      "desc": "Verheerende Musketensalven vor dem Entern (+55% Fernkampfschaden)."
+    },
+    "scurvy": {
+      "name": "Skorbut",
+      "desc": "Vitaminmangel auf langer Fahrt! Wird durch Limetten/Heilkräuter () oder Landgang geheilt."
+    },
+    "yellowFever": {
+      "name": "Gelbfieber",
+      "desc": "Tropisches Sumpffieber! Ein Schiffschirurg oder Heilkräuter () dämmen das Fieber ein."
+    },
+    "flux": {
+      "name": "Roter Ruhr-Fluss",
+      "desc": "Verdorbenes Brackwasser in den Fässern! Senkt die Kampfkraft im Entergefecht um 25%."
+    },
+    "abyssal_wrath": {
+      "name": "Zorn der Tiefe",
+      "desc": "+18% Kanonenschaden & +20% Kaperbeute"
+    },
+    "dread_chill": {
+      "name": "Totenkälte an Deck",
+      "desc": "-0.55 Moral-Erholung & -18% Kolonial-Handelspreise"
+    },
+    "phantom_gale": {
+      "name": "Geisterwind im Tuch",
+      "desc": "+14% Segelgeschwindigkeit & +14% Wendigkeit"
+    },
+    "rotting_stores": {
+      "name": "Fäulnishauch im Laderaum",
+      "desc": "+35% Nahrungsverbrauch & -25% Seuchenresistenz"
+    },
+    "hellfire_barrage": {
+      "name": "Rastlose Knochenhände",
+      "desc": "+16% Nachladetempo & +15% Reichweite"
+    },
+    "soul_toll": {
+      "name": "Blutzoll der Geschütze",
+      "desc": "-65 Max. Rumpf-HP & +25% Besatzungsverluste"
+    },
+    "undying_timbers": {
+      "name": "Unsterbliches Treibholz",
+      "desc": "+90 Max. Rumpf-HP & +1.5 Segel-Regeneration"
+    },
+    "barnacle_drag": {
+      "name": "Schwere Riff-Verkrustung",
+      "desc": "-12% Segelgeschwindigkeit & -12% Wendigkeit"
+    },
+    "cap_pir_1": {
+      "name": "Kapitän Benjamin Hornigold"
+    },
+    "cap_pir_2": {
+      "name": "Charles Vane"
+    },
+    "cap_pir_3": {
+      "name": "Kapitänin Anne Bonny"
+    },
+    "cap_eng_1": {
+      "name": "Kommodore Woodes Rogers"
+    },
+    "cap_eng_2": {
+      "name": "Kapitän Maynard"
+    },
+    "cap_spa_1": {
+      "name": "Almirante Don Juan Esteban de Ubilla"
+    },
+    "cap_spa_2": {
+      "name": "Capitán Rodrigo de Córdoba"
+    },
+    "cap_fra_1": {
+      "name": "Capitaine Jacques Cassard"
+    },
+    "cap_ned_1": {
+      "name": "Commandeur Pieter van Hoorn"
+    },
+    "cap_ned_2": {
+      "name": "Kapitein Laurens Prins"
+    },
+    "cap_den_1": {
+      "name": "Kommandør Peter Tordenskjold"
+    },
+    "sharpshooter": {
+      "name": "Scharfer Blick"
+    },
+    "master_fuse": {
+      "name": "Pulverkenner"
+    },
+    "windwhisperer": {
+      "name": "Windkundig"
+    },
+    "streamlined": {
+      "name": "Strömungsleser"
+    },
+    "drillmaster": {
+      "name": "Geschützdrill"
+    },
+    "fast_hands": {
+      "name": "Flinke Ladeschützen"
+    },
+    "quick_rig": {
+      "name": "Gefechtsbereit"
+    },
+    "ironration": {
+      "name": "Sparsam"
+    },
+    "prizemaster": {
+      "name": "Beutegespür"
+    },
+    "haggler": {
+      "name": "Feilscher"
+    },
+    "popular": {
+      "name": "Kameradschaftlich"
+    },
+    "stoutoak": {
+      "name": "Seefest"
+    },
+    "helmskill": {
+      "name": "Flinke Hand am Rad"
+    },
+    "boarding_fury": {
+      "name": "Enter-Veteran"
+    },
+    "eagle_eyes": {
+      "name": "Falkenauge"
+    },
+    "stowage_pro": {
+      "name": "Stau-Meister"
+    },
+    "drunkard": {
+      "name": "Durstige Kehle"
+    },
+    "glutton": {
+      "name": "Großer Appetit"
+    },
+    "hothead": {
+      "name": "Hitzkopf"
+    },
+    "rusty_drill": {
+      "name": "Träge Befehle"
+    },
+    "leadfoot": {
+      "name": "Schwerfällig"
+    },
+    "greedy": {
+      "name": "Abzweiger"
+    },
+    "clumsy": {
+      "name": "Feuchtes Pulver"
+    },
+    "superstitious": {
+      "name": "Abergläubisch"
+    },
+    "nearsighted": {
+      "name": "Kurzsichtig"
+    },
+    "careless": {
+      "name": "Sorglos mit Holz"
+    },
+    "quarrelsome": {
+      "name": "Streitsüchtig"
+    },
+    "drifter": {
+      "name": "Pflichtbewusster Freibeuter (Standard)",
+      "desc": "+3% Segeltempo, +3% Nachladetempo & +6 Frachtraum."
+    },
+    "bloodthirsty": {
+      "name": "Blutdurstiger Korsar",
+      "desc": "+12% Schaden im Enterkampf & +6% Kanonenschaden, aber -7% Handelspreise."
+    },
+    "cartographer": {
+      "name": "Geborener Kartograph",
+      "desc": "Zeichnet die Seekarte [M] auch ohne Navigator und hat +12% Sichtweite."
+    },
+    "silver_tongue": {
+      "name": "Silberzunge",
+      "desc": "+9% bessere Handelspreise & +15% Rufgewinn bei Aufträgen, aber -20 Rumpf-HP."
+    },
+    "iron_stomach": {
+      "name": "Eiserne Disziplin",
+      "desc": "-12% Nahrungs-/Rumverbrauch, -0.3s Rüstzeit & +20% Seuchenresistenz."
+    },
+    "night_owl": {
+      "name": "Geistersegler",
+      "desc": "+7% Höchstgeschwindigkeit & +6% Wendigkeit, aber -10 Frachtraum."
+    },
+    "master_gunner": {
+      "name": "Artillerie-Genie",
+      "desc": "+8% Nachladetempo & -0.4s Rüstzeit, aber -7% Enterkampf."
+    },
+    "perk_broadsides": {
+      "name": "Donnernde Breitseite",
+      "desc": "+8% Kanonenschaden, +6% Projektil-Reichweite & stärkere Moral-Schockwirkung."
+    },
+    "perk_boarding_master": {
+      "name": "Schrecken der Decks",
+      "desc": "+14% Nah- und Fernkampfkraft deiner Crew in Enterschlachten & Duellen."
+    },
+    "perk_pegleg_stash": {
+      "name": "Holzbein mit Geheimfach",
+      "desc": "+15% Einschüchterung im Fechtduell & +10 Frachtraum, aber -2% Wendigkeit."
+    },
+    "perk_scholar_parrot": {
+      "name": "Beleidigender Gelehrten-Papagei",
+      "desc": "Feindliche Moral sinkt beim Entern um 12% & +6% Handelspreise."
+    },
+    "perk_reef_skimmer": {
+      "name": "Untiefen-Fuchs",
+      "desc": "+5% Segeltempo, +8% Ruder-Wendigkeit & -25% Riffschaden."
+    },
+    "perk_bilge_discipline": {
+      "name": "Eiserne Bilgenzucht",
+      "desc": "+2.4 Rattenbekämpfung/Tag, -8% Proviantverbrauch & +15% Seuchenschutz."
+    },
+    "perk_quarantine": {
+      "name": "Schiffshygiene & Zitrusration",
+      "desc": "-35% Seuchenrisiko und +50% schnellere Heilung Verletzter."
+    },
+    "perk_treasure_hunter": {
+      "name": "Schatzjäger der Antillen",
+      "desc": "+22% mehr Dublonen bei Schatzkarten, -25% Fallenrisiko & +20% Landgang-Beute."
+    },
+    "perk_rum_alchemy": {
+      "name": "Rum-Alchemie in den Rohren",
+      "desc": "+12% Brandchance & +6% Nachladetempo, aber +10% Rumverbrauch."
+    },
+    "perk_hypno_eyepatch": {
+      "name": "Hypnotische Doppel-Augenklappe",
+      "desc": "+10% bessere Preise im Kontor & +15% Beziehung bei See-Gesprächen."
+    },
+    "perk_chain_shredder": {
+      "name": "Masten-Schnitter",
+      "desc": "EXKLUSIV (vs. Festungsbrecher): +10% Nachladetempo & +8% Reichweite für Verfolgungsjagden."
+    },
+    "perk_siege_mortar": {
+      "name": "Festungsbrecher-Kaliber",
+      "desc": "EXKLUSIV (vs. Masten-Schnitter): +14% Kanonenschaden & +60 Max. Rumpf-HP, aber -4% Segeltempo."
+    },
+    "perk_night_smuggler": {
+      "name": "Nachtschatten-Schmuggler",
+      "desc": "+22% Sichtweite bei Nacht/Nebel, +18 Frachtraum & +6% Segeltempo."
+    },
+    "perk_colony_governor": {
+      "name": "Kolonialer Bauherr",
+      "desc": "-18% Kolonie-Baukosten, -12% Werftkosten & schaltet Basis-Gründung auch ohne Baumeister frei!"
+    },
+    "perk_admiral": {
+      "name": "Geborener Flottenführer",
+      "desc": "+12 Max. Besatzung, +12% Kampfkraft für Begleitschiffe & volle Offiziersharmonie."
+    },
+    "perk_iron_keel": {
+      "name": "Kupferbeschlagener Tiefgang",
+      "desc": "-45% Rumpfschaden an Riffen/Sandbänken und +75 Max. Rumpf-HP."
+    },
+    "perk_accord_shanty": {
+      "name": "Taktisches Gefechts-Akkordeon",
+      "desc": "+25% Moral-Regeneration & -0.4s Rüstzeit."
+    },
+    "perk_swashbuckler_king": {
+      "name": "Klingenmeister von Toledo",
+      "desc": "EXKLUSIV (vs. Salven-Linie): +18% Enter-Nahkampf & +4 auf Hieb/Stich/Parade im Kapitänsduell!"
+    },
+    "perk_musket_volley": {
+      "name": "Salven-Füsiliere an Deck",
+      "desc": "EXKLUSIV (vs. Klingenmeister): +22% Enter-Fernkampf, -15% eigene Verluste & Mastkorb-Schütze aktiv!"
+    },
+    "perk_trade_monopoly": {
+      "name": "Westindien-Handelsmonopol",
+      "desc": "EXKLUSIV (vs. Bluthund): +12% Handelspreise, +30 Frachtraum & Kontor-Auskunft überall!"
+    },
+    "perk_black_flag_terror": {
+      "name": "Gnadenloser Freibeuterfürst",
+      "desc": "EXKLUSIV (vs. Handelsmonopol): +24% Prisenbeute & +10% Kanonenschaden, aber -10% Kontorpreise."
+    },
+    "perk_storm_navigator": {
+      "name": "Auge des Hurrikans",
+      "desc": "+30% Sturm-/Mahlstromschutz, +25% Strömungsschub & Seekarten-Zeichnung [M]!"
+    },
+    "perk_klabautermann_tea": {
+      "name": "Teestunde mit dem Klabautermann",
+      "desc": "Regeneriert auf See +1.4 Rumpf & Segel und aktiviert das Untiefen-Radar!"
+    },
+    "perk_leviathan_slayer": {
+      "name": "Schrecken der Seeungeheuer",
+      "desc": "+12% Kanonenschaden, +90 Max. Rumpf-HP & +20% Sturmresistenz."
+    },
+    "perk_ghost_hunter": {
+      "name": "Geisterjäger der Karibik",
+      "desc": "+35% Fernglas-Tempo, +30% Sichtweite, +25% Seuchenschutz & +0.30 Moral."
+    },
+    "perk_grand_commodore": {
+      "name": "Großkommodore der Armada",
+      "desc": "+20% Crew-Effizienz, +18 Max. Besatzung, +10% Nachladetempo & -0.5s Rüstzeit!"
+    },
+    "voodoo_ghost_form": {
+      "name": "Ritual des Baron Samedi: Geist-Verwandlung!",
+      "desc": "Verwandelt Euren Kapitän in ein Geisterwesen! +20% Duell-Stärke, Seuchenimmunität, +30 Rumpf-HP & -35 Reputation."
+    },
+    "voodoo_wind_loa": {
+      "name": "Atem von Agwé (Geisterwind-Segnung)",
+      "desc": "+12% Segelgeschwindigkeit, +10% Wendigkeit & Segel heilen nachts ohne Segeltuch!"
+    },
+    "voodoo_soul_cannons": {
+      "name": "Fluch der Loa-Kugeln (Seelenbrand)",
+      "desc": "+12% Kanonenschaden und 18% Chance auf Grünes Geisterfeuer!"
+    },
+    "voodoo_zombie_watch": {
+      "name": "Untote Deckwache (Blutzoll-Schutz)",
+      "desc": "+25% Crew-Effektivität, -30% Besatzungsverluste, +15 Max. Crew & -25% Nahrungsbedarf."
+    },
+    "cannons": {
+      "name": "Batteriedeck-Pforten erweitern (+2 Geschützplätze)",
+      "desc": "+1 Geschützpforte Backbord & Steuerbord"
+    },
+    "reload": {
+      "name": "Geschützdrill & Ladeschützen",
+      "desc": "Verkürzt die Nachladezeit aller Bord- und Bugkanonen um 5%"
+    },
+    "damage": {
+      "name": "Pulverkammer & Richtkeile optimieren",
+      "desc": "+3% Zusatzschaden & +4% Reichweite"
+    },
+    "sails": {
+      "name": "Verstärkte Royal-Takelage",
+      "desc": "+30 Max. Segel-HP & +3.5% Höchstgeschwindigkeit"
+    },
+    "hull": {
+      "name": "Eichenspanten & Kupferbeplankung",
+      "desc": "+65 Max. Rumpf-HP & höhere Rammstoß-Wucht"
+    },
+    "cargo": {
+      "name": "Frachtraum & Quartiere erweitern",
+      "desc": "+14 Frachtraum & +6 Max. Besatzung"
+    },
+    "bp_skull_cove": {
+      "name": "Schädelbucht (Nord-Bahamas)"
+    },
+    "bp_bimini": {
+      "name": "Westbucht von Bimini"
+    },
+    "bp_abaco_north": {
+      "name": "Sturmklippe von Abaco"
+    },
+    "bp_florida_bay": {
+      "name": "Mangroven-Ankerplatz Florida"
+    },
+    "bp_cape_sable": {
+      "name": "Kap-Sable-Lagune"
+    },
+    "bp_cuba_west": {
+      "name": "Schmugglerbucht Cabo San Antonio"
+    },
+    "bp_cuba_north": {
+      "name": "Korallen-Atoll Cayo Romano"
+    },
+    "bp_guantanamo": {
+      "name": "Verborgene Ostbucht Kubas"
+    },
+    "bp_cayman_brac": {
+      "name": "Schildkröten-Strand (Cayman)"
+    },
+    "bp_blue_lagoon": {
+      "name": "Blaue Lagune (Ost-Jamaika)"
+    },
+    "bp_gonave": {
+      "name": "Nordkap von Hispaniola"
+    },
+    "bp_turks_caicos": {
+      "name": "Salzbank der Turks-Inseln"
+    },
+    "bp_mona_passage": {
+      "name": "Klippenbucht der Mona-Passage"
+    },
+    "bp_virgin_gorda": {
+      "name": "Felsenbäder von Virgin Gorda"
+    },
+    "bp_barbuda": {
+      "name": "Riffbucht von Barbuda"
+    },
+    "bp_st_vincent": {
+      "name": "Vulkanbucht der Grenadinen"
+    },
+    "bp_barbados_east": {
+      "name": "Atlantik-Klippe Ost-Barbados"
+    },
+    "bp_paria_gulf": {
+      "name": "Drachenmaul-Bucht (Trinidad)"
+    },
+    "bp_tortuga_salada": {
+      "name": "Perlenbank vor Margarita"
+    },
+    "bp_aruba": {
+      "name": "Dünenbucht von Aruba"
+    },
+    "bp_honduras_cape": {
+      "name": "Korsaren-Flussmündung Honduras"
+    },
+    "bp_yucatan_north": {
+      "name": "Flamingo-Lagune von Yucatán"
+    },
+    "nassau": {
+      "name": "Nassau"
+    },
+    "tortuga": {
+      "name": "Tortuga"
+    },
+    "providencia": {
+      "name": "Old Providence"
+    },
+    "inagua": {
+      "name": "Great Inagua"
+    },
+    "havanna": {
+      "name": "Havanna"
+    },
+    "santiago": {
+      "name": "Santiago de Cuba"
+    },
+    "trinidad_cuba": {
+      "name": "Trinidad (WIC-Kontor)"
+    },
+    "staugustine": {
+      "name": "San Agustín (Florida)"
+    },
+    "campeche": {
+      "name": "Campeche"
+    },
+    "portobelo": {
+      "name": "Portobelo (Panama)"
+    },
+    "cartagena": {
+      "name": "Cartagena"
+    },
+    "maracaibo": {
+      "name": "Maracaibo"
+    },
+    "sanjuan": {
+      "name": "San Juan (Westindien)"
+    },
+    "santodomingo": {
+      "name": "Santo Domingo"
+    },
+    "portroyal": {
+      "name": "Port Royal (Kingston)"
+    },
+    "cayman": {
+      "name": "Grand Cayman"
+    },
+    "eleuthera": {
+      "name": "Governor’s Harbour"
+    },
+    "stkitts": {
+      "name": "St. Kitts"
+    },
+    "antigua": {
+      "name": "English Harbour (Antigua)"
+    },
+    "bridgetown": {
+      "name": "Bridgetown (Barbados)"
+    },
+    "portauprince": {
+      "name": "Port-au-Prince"
+    },
+    "leogane": {
+      "name": "Léogâne"
+    },
+    "guadeloupe": {
+      "name": "Basse-Terre (Guadeloupe)"
+    },
+    "martinique": {
+      "name": "Fort-de-France"
+    },
+    "stlucia": {
+      "name": "Castries (St. Lucia)"
+    },
+    "willemstad": {
+      "name": "Willemstad (Curaçao)"
+    },
+    "nieuw_middelburg": {
+      "name": "Nieuw Middelburg"
+    },
+    "oranjestad_reef": {
+      "name": "Fort Oranje (Zentral-Atoll)"
+    },
+    "charlotte_amalie": {
+      "name": "Charlotte Amalie (St. Thomas)"
+    },
+    "christiansvaern": {
+      "name": "Christiansværn (Nordisches Riff)"
+    },
+    "fv_abaco": {
+      "name": "Fischerdorf Abaco-Bucht"
+    },
+    "fv_cat_island": {
+      "name": "Fischerdorf Cat Island"
+    },
+    "fv_fl_keys": {
+      "name": "Muschelfischer der Keys"
+    },
+    "fv_pines": {
+      "name": "Langustendorf Isla de Pinos"
+    },
+    "fv_negril": {
+      "name": "Fischerhütten von Negril"
+    },
+    "fv_samana": {
+      "name": "Perlenfischer von Samaná"
+    },
+    "fv_cozumel": {
+      "name": "Küstendorf Cozumel"
+    },
+    "fv_bonaire": {
+      "name": "Salzfischer von Bonaire"
+    },
+    "fv_tobago": {
+      "name": "Bucht von Tobago"
+    },
+    "fv_dominica": {
+      "name": "Krabbenfischer von Dominica"
+    },
+    "fv_voodoo_bayou": {
+      "name": "Pfahlbaudorf Bois-Caïman (Nebelmoor)"
+    },
+    "site_florida": {
+      "name": "Schiffbruch-Bucht von Florida",
+      "desc": "Ein auf messerscharfen Korallen aufgelaufenes Schatzschiff der Silberflotte von 1714."
+    },
+    "site_yucatan": {
+      "name": "Versunkener Maya-Tempel von Tulum",
+      "desc": "Überwucherte Stufenpyramiden voller Opferfallen im tiefen Dschungel."
+    },
+    "site_cuba": {
+      "name": "Schmugglerhöhle der Isla de la Juventud",
+      "desc": "Versteckte Kalksteinhöhle mit alten Pulverfallen am Eingang."
+    },
+    "site_hispaniola": {
+      "name": "Verlassene Geister-Plantage von Samaná",
+      "desc": "Überwucherte Gewölbekeller voller Heilkräuter und eingemauerter Dublonen."
+    },
+    "site_curacao": {
+      "name": "Totenkopf-Lagune vor Curaçao",
+      "desc": "Verborgenes Korsarenversteck hinter messerscharfen Riffen."
+    },
+    "site_darien": {
+      "name": "Verlorene Konquistadoren-Mine von Darién",
+      "desc": "Einsturzgefährdete spanische Goldmine tief im Dschungel Panamas."
+    },
+    "site_mosquito": {
+      "name": "Totensümpfe der Moskitoküste",
+      "desc": "Fieberverseuchtes Mangroven-Labyrinth mit einem Altar der Alten."
+    },
+    "site_trin": {
+      "name": "Goldschlucht des Orinoco-Deltas",
+      "desc": "Ein sagenhafter Konquistadorenschatz am südlichen Rand der Karibik."
+    },
+    "site_puertorico": {
+      "name": "Inquisitions-Katakomben von Ponce",
+      "desc": "Unterirdische Bastionskrypten mit vermauerten Schatzkammern."
+    },
+    "site_jamaica": {
+      "name": "Blutbucht von Montego",
+      "desc": "Altes Freibeuterlager an der zerklüfteten Nordküste Jamaikas."
+    },
+    "site_antigua": {
+      "name": "Korallenwrack der Royal Sovereign",
+      "desc": "Das halb gesunkene Flaggschiff eines abgesetzten Gouverneurs."
+    },
+    "site_keywest": {
+      "name": "Teufelsriff der Marquesas Keys",
+      "desc": "Tückische Gezeitensandbänke voller aufgerissener Galeonenrümpfe."
+    },
+    "site_trinidad_isle": {
+      "name": "Schwarzer Pechsee von La Brea (Trinidad)",
+      "desc": "Versunkene Kron-Truhen am Rand des kochenden Naturasphaltsees."
+    },
+    "site_margarita": {
+      "name": "Kron-Perlengewölbe der Isla Margarita",
+      "desc": "Ein schwer gesichertes Perlen- und Silberdepot der spanischen Krone."
+    },
+    "site_andros_blue": {
+      "name": "Gezeitengrotte von Andros",
+      "desc": "Unterspülte Kalksteinhöhle mit dem Tresor einer gekenterten Brigg."
+    },
+    "site_eleuthera_reef": {
+      "name": "Sturmklippen des Glass Window (Eleuthera)",
+      "desc": "Zerschellter Ostindienfahrer unter einer natürlichen Felsbrücke."
+    },
+    "site_caicos_shoal": {
+      "name": "Silberbank von Caicos",
+      "desc": "Flache Korallenbank, auf der ein Konvoi seine Kriegskasse verlor."
+    },
+    "site_matanzas_cave": {
+      "name": "Tropfstein-Katakomben von Matanzas",
+      "desc": "Tief verzweigtes Höhlensystem an Kubas Nordküste."
+    },
+    "site_sierra_maestra": {
+      "name": "Königsstollen der Sierra Maestra",
+      "desc": "Aufgegebener Kupfer- und Silberstollen hoch über den Klippen Kubas."
+    },
+    "site_tortuga_skull": {
+      "name": "Henkersgrotte der Flibustier (Tortuga)",
+      "desc": "Mit Selbstschüssen gesichertes Beutelager der ersten Bukaniere."
+    },
+    "site_tiburon_crypt": {
+      "name": "Versunkene Krypta von Kap Tiburon",
+      "desc": "Alte Ordensfestung, deren Kellergewölbe nie geplündert wurden."
+    },
+    "site_blue_mountains": {
+      "name": "Nebelschlucht der Blue Mountains",
+      "desc": "Steile Dschungelschlucht Jamaikas mit verstecktem Spaniergold."
+    },
+    "site_cayman_grotto": {
+      "name": "Schwarze Korallengrotte von Cayman",
+      "desc": "Nur bei Ebbe zugängliche Schmugglergrotte."
+    },
+    "site_campeche_maya": {
+      "name": "Jaguartempel der Laguna de Términos",
+      "desc": "Uraltes Maya-Heiligtum hinter dichten Mangrovensümpfen."
+    },
+    "site_roatan_cove": {
+      "name": "Felsenfestung der Roatán-Korsaren",
+      "desc": "Verlassenes Bollwerk berüchtigter Golf-Freibeuter."
+    },
+    "site_providencia_pk": {
+      "name": "Morgan’s Teufelsfelsen (San Andrés)",
+      "desc": "Ein nach Panama-Beutezügen versiegeltes Felsendepot."
+    },
+    "site_santa_marta": {
+      "name": "Smaragdschlucht der Sierra Nevada",
+      "desc": "Heilige Terrassenstadt hoch über der Küste Neugranadas."
+    },
+    "site_coro_dunes": {
+      "name": "Versandete Welser-Krypta von Coro",
+      "desc": "Unter Wanderdünen begrabene Schatzkeller früherer Entdecker."
+    },
+    "site_soufriere_pit": {
+      "name": "Schwefelkrater von La Soufrière",
+      "desc": "Dampfende Vulkanspalte mit einer verborgenen Kriegskasse."
+    },
+    "site_pitons_vault": {
+      "name": "Schmugglergruft der Zwillings-Pitons",
+      "desc": "Steil in den Basalt geschlagenes Schatzlager zwischen den Vulkankegeln."
+    },
+    "site_leg_ubilla": {
+      "name": "Legendäres Flaggschiff-Grab der Silberflotte",
+      "desc": "Das unberührte Hauptschatzschiff mit dem persönlichen Königsfünftel Philipps V.!"
+    },
+    "site_leg_tikal_coast": {
+      "name": "Verbotene Goldpyramide von Xibalbá",
+      "desc": "Tödliches Unterwelt-Heiligtum voller Klingengänge und purem Tempelgold!"
+    },
+    "site_leg_inquisitor": {
+      "name": "Geheimes Großinquisitor-Gewölbe Neugranadas",
+      "desc": "Jahrzehntelang gehortete Kronjuwelen hinter dreifachen Schwarzpulver-Siegeln!"
+    },
+    "site_leg_eldorado": {
+      "name": "Versiegelte Königskammer von El Dorado",
+      "desc": "Der sagenumwobene Goldschatz der Andenkönige am äußersten Rand der Neuen Welt!"
+    },
+    "round": {
+      "name": "Vollkugeln"
+    },
+    "chain": {
+      "name": "Kettenkugeln"
+    },
+    "grape": {
+      "name": "Kartätschen"
+    }
+  },
+  "tactics": {
+    "bowRake": "BUG-LÄNGSBESTREICHUNG! -{dmg}",
+    "sternRake": "HECK-LÄNGSBESTREICHUNG! -{dmg}",
+    "rudderJammed": "RUDER BLOCKIERT!",
+    "mastSnapped": "MAST GEBROCHEN!",
+    "mastRepaired": "Not-Takelage steht wieder!",
+    "whiteFlagFloat": "STREICHT DIE SEGEL!",
+    "whiteFlagPrompt": "Kapitulation annehmen: {name} [U]",
+    "smugglerExposed": "ENTTARNT: Schmuggler unter falscher Flagge!",
+    "draftLight": "Tiefgang: Leicht (Ballast)",
+    "draftMedium": "Tiefgang: Mittel (Handelsfahrt)",
+    "draftHeavy": "Tiefgang: Tief beladen (Fette Prise!)"
+  },
+  "surrender": {
+    "plea": "„Gnade, Kapitän! Unser Schiff ist zusammengeschossen – wir übergeben Euch freiwillig Ladung & Kriegskasse gegen freien Abzug!“",
+    "acceptBtn": "Prise & Lösegeld übernehmen (+{gold} G{cargo}) – Ziehen lassen",
+    "boardAnywayBtn": "Keine Gnade – Längsseits gehen & Entern!",
+    "acceptedLog": "„{ship}“ strich auf See die Flagge und übergab +{gold} G{cargo} ohne Blutvergießen!"
+  },
+  "respec": {
+    "confirmExclTitle": "Exklusive Spezialisierung wählen?",
+    "confirmExclBody": "Wenn du <strong>{chosen}</strong> freischaltest, wird der Gegenpfad <strong>{blocked}</strong> dauerhaft gesperrt (bis zu einer Doktrin-Neuausrichtung im Gouverneurspalast).<br><br>Willst du diese Doktrin jetzt festlegen?",
+    "govCardTitle": "Admiralitäts-Stabsakademie: Doktrin & Skilltrees zurücksetzen",
+    "govCardDesc": "Setzt alle vergebenen Kapitäns-Perks sowie sämtliche Skilltree-Talente (Kapitän & Offiziere) zurück und erstattet alle Punkte vollständig.",
+    "govBtn": "Doktrin & Talente neu ausrichten"
+  },
+  "spyglass": {
+    "tier0Badge": "Eigenes Auge (Basis-Optik)",
+    "tier1Badge": "Ausguck Lv.1 (Schiffs- & Zustandsanalyse)",
+    "tier2Badge": "Ausguck Lv.2 (Geschütz- & Ladungsanalyse)",
+    "tier3Badge": "Meister-Ausguck Lv.{lvl} (Volle Feind-Aufklärung!)",
+    "hintUpgrade": "Heuere Ausguck / Scharfschütze an (und steigere ihr Level) für präzisere Aufklärung!",
+    "gunsApprox": "~{min}–{max} Geschütze",
+    "gunsExact": "{cnt} Geschütze",
+    "crewVague": "Crew: {est}",
+    "crewSmall": "Kleine Crew (<35)",
+    "crewMed": "Mittlere Crew (35–80)",
+    "crewLarge": "Große Besatzung (80+)",
+    "condIntact": "Rumpf intakt",
+    "condDamaged": "Rumpf angeschlagen",
+    "condCrippled": "Schwer beschädigt!",
+    "cargoUnknown": "Ladung: Unbekannt (Ausguck Lv.2+ nötig)",
+    "cargoTypeOnly": "Hauptladung: {good} (Menge ab Lv.3+)",
+    "cargoExact": "Ladung: {good} ({qty} Einh.) • Kriegskasse: {gold} G",
+    "controlsIdle": "Mausrad: Zoom (1.8×–5.2×) • Weites Sichtfeld • [Z / Esc] Absetzen"
+  },
+  "makeshift": {
+    "btnStart": "[5] Behelfs-Rep.",
+    "btnSubReady": "Bis 25% (Anker)",
+    "btnCancel": "[5] Abbrechen!",
+    "btnSubActive": "Beidrehen...",
+    "btnSubCapped": "Max 25%",
+    "startLog": "Schiff beigedreht! Deine Mannschaft flickt Lecks & Notsegel notdürftig bis 25% (Bewegungsunfähig – [5] oder [W] zum Abbrechen).",
+    "cancelLog": "Notdürftige Reparatur abgebrochen – die Mannschaft geht wieder an die Segel!",
+    "doneLog": "Behelfsreparatur abgeschlossen (25% Rumpf & Segel erreicht) – dein Schiff ist wieder reisefähig!",
+    "hitInterruptLog": "Kanonentreffer! Die Crew muss das Kalfatern abbrechen und zurück auf Gefechtsstation!",
+    "floatLabel": "Behelfsreparatur ({pct}%) – [5/W] Abbruch"
+  },
+  "expedition": {
+    "warn2Days": "DEPESCHE: {faction} sammelt ein Strafgeschwader ({ships} Kriegsschiffe) gegen deinen Hafen „{harbor}“! Ankunft in ~2 Tagen!",
+    "warn1Day": "SPÄHERMELDUNG: Das {faction}-Belagerungsgeschwader erreicht „{harbor}“ in weniger als 1 Tag!",
+    "arrived": "BELAGERUNG! Das Strafgeschwader von {faction} ({ships} Schiffe) ist vor „{harbor}“ aufmarschiert und eröffnet das Feuer!",
+    "repelled": "SIEG VOR „{harbor}“! Das feindliche Strafgeschwader wurde zerschlagen (+{gold} G Kriegsbeute & +45 XP)!",
+    "sacked": "„{harbor}“ GEPLÜNDERT! Ohne intakte Küstenbastion hat das {faction}-Geschwader {gold} G aus deinem Kontor geraubt und zieht ab!",
+    "empireWarnBadge": "Belagerungsflotte ({faction}) in {hours}h!",
+    "empireActiveBadge": "UNTER BELAGERUNG ({left} Schiffe)!",
+    "mapWarnTag": "Strafexpedition ({hours}h)",
+    "mapSiegeTag": "BELAGERUNG!"
+  },
+  "highStakes": {
+    "mapFragBonus": "(+1 zerrissenes Schatzkarten-Fragment vom Blutgold-Tisch gewonnen: {cur}/3!)",
+    "mapFullBonus": "(3/3 Kartenteile komplett – Schatzort „{site}“ auf [M] enthüllt!)",
+    "silverRouteBonus": "(Geheime Silberflotten-Depesche auf [M] markiert!)",
+    "stakeHint": "Blutgold-Sondereinsatz: Chance auf Schatzkarten-Fragmente & Silberflotten-Kurse bei Sieg ab 250 G!"
+  }
+}

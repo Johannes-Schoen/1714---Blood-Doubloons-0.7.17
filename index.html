@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>1714 - Blood and Doubloons</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&family=Pirata+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="colyseus_polyfill.js"></script>
+  <script src="https://unpkg.com/colyseus.js@0.15.9/dist/colyseus.js" defer></script>
+</head>
+<body>
+
+<div id="gameContainer">
+  <canvas id="gameCanvas"></canvas>
+
+  <div id="mainMenuOverlay">
+    <div id="menuBgWrap">
+      <video id="menuBgVideo" autoplay loop muted playsinline preload="auto">
+        <source src="menu.mp4" type="video/mp4">
+        <source src="menu.webm" type="video/webm" onerror="var v=document.getElementById('menuBgVideo'),g=document.getElementById('menuBgGif');if(v)v.style.display='none';if(g)g.style.display='block';">
+      </video>
+      <img id="menuBgGif" src="menu.gif" alt="Menu Background" style="display:none;">
+      <div id="menuCampfireGlow"></div>
+    </div>
+    <div class="menu-box title-screen-layout" id="mainMenuContent"></div>
+  </div>
+
+  <div id="introOverlay" onclick="skipGameIntro()">
+    <div id="introMediaWrap"><img id="introGifImg" src="intro.gif" alt="Storm Intro"></div>
+    <div class="intro-letterbox-top">
+      <button class="sm-btn" style="padding:6px 14px; font-size:13px; background:rgba(15,23,42,0.88);" id="skipIntroBtn" onclick="event.stopPropagation(); skipGameIntro();">Überspringen [Esc / Leertaste]</button>
+    </div>
+    <div class="intro-letterbox-bottom"><div id="introStoryText"></div></div>
+  </div>
+
+  <div id="topHud">
+    <div class="panel ship-status-panel" id="shipStatusPanel">
+      <canvas id="shipStatusPanelBgCanvas"></canvas>
+      <div class="status-grid">
+        <div id="hudLabelHull">Rumpf:</div>
+        <div class="bar-bg"><div id="hullBar" class="bar-fill"></div></div>
+        <div id="hullText">280/280</div>
+
+        <div id="hudLabelSail">Segel:</div>
+        <div class="bar-bg"><div id="sailBar" class="bar-fill"></div></div>
+        <div id="sailText">100%</div>
+
+        <div id="hudLabelCrew">Crew:</div>
+        <div class="bar-bg"><div id="crewBar" class="bar-fill"></div></div>
+        <div id="crewText">24/44</div>
+
+        <div id="hudLabelMorale">Moral:</div>
+        <div class="bar-bg"><div id="moraleBar" class="bar-fill"></div></div>
+        <div id="moraleText">76%</div>
+      </div>
+
+      <div class="supply-bar">
+        <div class="supply-pill" id="foodPill"><span class="pill-lbl">Prov.</span> <span id="foodText">8</span></div>
+        <div class="supply-pill" id="rumPill"><span class="pill-lbl">Rum</span> <span id="rumText">6</span></div>
+        <div class="supply-pill" id="medPill"><span class="pill-lbl">Arznei</span> <span id="medText">2</span></div>
+        <div class="supply-pill" id="timberPill"><span class="pill-lbl">Holz</span> <span id="timberText">4</span></div>
+        <div class="supply-pill" id="canvasPill"><span class="pill-lbl">Tuch</span> <span id="canvasText">3</span></div>
+        <div class="supply-pill" id="cannonSupplyPill"><span class="pill-lbl">Gesch.</span> <span id="cannonSupplyText">6/6</span></div>
+        <div class="supply-pill" id="woundedPill" style="display:none;"><span class="pill-lbl">Verw.</span> <span id="woundedText">0</span></div>
+        <div class="supply-pill" id="firePill" style="display:none; cursor:pointer;" onclick="extinguishShipFire()">Brand [X]</div>
+        <div class="supply-pill" id="diseasePill" style="display:none;"><span id="diseaseText">Gesund</span></div>
+        <div style="color:#94a3b8; font-size:10.5px;" id="supplyDaysText">~10T</div>
+      </div>
+
+      <div class="cannon-status">
+        <div>
+          <div><strong id="hudLabelPortSide">Backbord (Q)</strong></div>
+          <div id="portPips" class="pip-row"></div>
+        </div>
+        <div>
+          <div><strong id="hudLabelStbdSide">Steuerbord (E)</strong></div>
+          <div id="stbdPips" class="pip-row"></div>
+        </div>
+        <div style="text-align:right; min-width:82px;">
+          <div id="sailStageText" style="color:#ffd700; font-weight:bold; font-size:11.5px;">Halbe Fahrt</div>
+          <div id="knotsText" style="color:#94a3b8; font-size:10.5px;">0.0 kn</div>
+          <div id="regionText" style="color:#38bdf8; font-size:10px; max-width:96px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">Offene See</div>
+        </div>
+      </div>
+    </div>
+
+    <div id="centerHud">
+      <div class="panel ammo-bar">
+        <button class="mode-btn" id="modeBtn" onclick="toggleCombatMode()">
+          <span id="modeTitle">[C] Reise</span><span class="sub" id="modeSub">+18% Tempo</span>
+        </button>
+        <button class="mode-btn" id="fireCadenceBtn" onclick="toggleFireCadence()" style="border-color:#f59e0b; color:#fde047; background:#2c1d0c;">
+          <span id="fireCadenceTitle">[N] Einzel</span><span class="sub" id="fireCadenceSub">Gezielt</span>
+        </button>
+        <button class="ammo-btn active" id="ammoBtn1" onclick="selectAmmo('round')">
+          <span id="ammoTitle1">[1] Voll</span><span class="sub" id="ammoSub1">Rumpf</span>
+        </button>
+        <button class="ammo-btn" id="ammoBtn2" onclick="selectAmmo('chain')">
+          <span id="ammoTitle2">[2] Kette</span><span class="sub" id="ammoSub2">Segel</span>
+        </button>
+        <button class="ammo-btn" id="ammoBtn3" onclick="selectAmmo('grape')">
+          <span id="ammoTitle3">[3] Schrot</span><span class="sub" id="ammoSub3">Nahkampf</span>
+        </button>
+        <button class="skill-btn" id="skillBtn4" onclick="useOfficerSkill('salvo')" disabled>
+          <span id="skillTitle4">[4] Salve</span><span class="sub" id="skillSub4">Gesperrt</span>
+        </button>
+        <button class="skill-btn" id="skillBtn5" onclick="useOfficerSkill('repair')" disabled>
+          <span id="skillTitle5">[5] Not-Rep.</span><span class="sub" id="skillSub5">Gesperrt</span>
+        </button>
+        <button class="skill-btn" id="spyglassBtn" onclick="toggleSpyglass()" style="border-color:#d4af37; color:#fde68a;">
+          <span id="spyglassTitle">[Z] Optik</span><span class="sub" id="spyglassSub">Fernglas</span>
+        </button>
+        <button class="skill-btn" id="hudMoreTacticsBtn" onclick="const d=document.getElementById('hudExtraDrawer'); if(d){ d.classList.toggle('open'); this.querySelector('.sub').textContent=d.classList.contains('open')?'Schließen':'R • T • J'; }" style="border-color:#8b6914; color:#f5d687;" title="Spezialausrüstung [R], Tarnflagge [T] & Flottensalut [J] ein-/ausklappen">
+          <span>Manöver</span><span class="sub">R • T • J</span>
+        </button>
+        <span id="hudExtraDrawer" class="hud-extra-drawer">
+          <button class="skill-btn" id="equipBtnR" onclick="useSpecialEquipmentAction()" disabled>
+            <span id="equipTitleR">[R] Ausr.</span><span class="sub" id="equipSubR">—</span>
+          </button>
+          <button class="skill-btn" id="flagBtn" onclick="cycleFalseFlag()">
+            <span id="flagTitle">[T] Flagge</span><span class="sub" id="flagSub">Echt</span>
+          </button>
+          <button class="skill-btn" id="saluteHudBtn" onclick="triggerFleetSalute()" title="Zeremonieller Salutschuss in Gefechtsposition [Taste J]" style="border-color:#d4af37; color:#fef08a;">
+            <span id="saluteHudTitle">[J] Salut</span><span class="sub">Ehrensalve</span>
+          </button>
+        </span>
+      </div>
+
+      <div id="officerHudWrap">
+        <div id="officerHudBar"></div>
+        <button id="collapseOffBtn"></button>
+      </div>
+
+      <div class="panel" id="fleetOrdersBar">
+        <span style="color:#38bdf8; font-weight:bold;" id="fleetOrderLabel">Flotte:</span>
+        <button class="fleet-cmd-btn active" id="fCmd_form" onclick="setFleetOrder('formation')" title="Keil-Formation schräg achtern">Keil</button>
+        <button class="fleet-cmd-btn" id="fCmd_line" onclick="setFleetOrder('line')" title="Kiellinie hintereinander im Kielwasser">Linie</button>
+        <button class="fleet-cmd-btn" id="fCmd_abreast" onclick="setFleetOrder('abreast')" title="Breite Formation links & rechts neben dem Flaggschiff">Breit</button>
+        <button class="fleet-cmd-btn" id="fCmd_anchor" onclick="setFleetOrder('anchor')" title="Flotte wirft an ihrer aktuellen Position den Anker">Anker</button>
+        <button class="fleet-cmd-btn" id="fCmd_attack" onclick="setFleetOrder('attack')" title="Offensiver Angriff auf Feinde & Monster">Angriff</button>
+        <button class="fleet-cmd-btn" id="fCmd_cover" onclick="setFleetOrder('cover')" title="Rückzug decken mit Kettenkugeln">Decken</button>
+        <button class="fleet-cmd-btn" id="fCmd_cease" onclick="toggleFleetCeaseFire()" style="border-color:#f59e0b; color:#fde68a;" title="Feuer einstellen / Feuer frei umschalten">Feuer halt!</button>
+        <button class="fleet-cmd-btn" id="fCmd_salute" onclick="triggerFleetSalute()" style="border-color:#ffd700; color:#fef08a;" title="Ganze Flotte feuert eine donnernde Ehrensalve [Taste J]">Salut [J]</button>
+        <span style="color:#94a3b8; margin-left:2px;">|</span>
+        <button class="fleet-cmd-btn active" id="fAmmo_round" onclick="setFleetAmmo('round')">Voll</button>
+        <button class="fleet-cmd-btn" id="fAmmo_chain" onclick="setFleetAmmo('chain')">Kette</button>
+        <button class="fleet-cmd-btn" id="fAmmo_grape" onclick="setFleetAmmo('grape')">Schrot</button>
+      </div>
+
+      <div id="hailRequestBanner"></div>
+      <div id="tutorialBanner"></div>
+    </div>
+
+    <div class="panel stats-col">
+      <div class="stats-row">
+        <div><span class="stat-lbl">Gold</span> <span id="goldText" style="color:#ffd700;">380</span></div>
+        <div><span class="stat-lbl">Fracht</span> <span id="cargoText">12/65</span></div>
+        <div><span class="stat-lbl">Flotte</span> <span id="fleetCountText" style="color:#38bdf8;">1/3</span></div>
+        <div id="repPersonalHud">Ruf 0</div>
+        <div style="color:#fde047;"><span id="clockIcon" class="stat-lbl">Tag</span> <span id="clockText">12:00</span></div>
+      </div>
+      <div class="stats-row">
+        <button class="sm-btn" style="border-color:#38bdf8; color:#e0f2fe;" onclick="toggleShipInventoryModal()" id="shipInvBtnHud" title="Schiff, Offiziere, Boni/Malusse & Kapitäns-Inventar (Taste I)">Schiff (I)</button>
+        <button class="sm-btn" onclick="toggleCaptainModal()" id="capBtnHud">Lv.1 (K)</button>
+        <button class="sm-btn" onclick="toggleWorldMap()" id="mapBtnHud">Karte (M)</button>
+        <button class="sm-btn" onclick="toggleLogbookModal()" id="logBtnHud">Log (L)</button>
+        <button class="sm-btn" onclick="toggleCameraViewMode()" id="camModeBtnHud" title="2.5D-Kamerawinkel umschalten (Taste O oder Mittlere Maustaste)">Sicht (O)</button>
+        <button class="sm-btn" onclick="toggleAudioMute()" id="muteBtnHud">Ton An</button>
+        <button class="sm-btn" onclick="const rl=document.getElementById('repList'); if(rl) rl.classList.toggle('collapsed-rep');" title="Nationen-Ruf ein-/ausklappen">Kronen</button>
+        <button class="sm-btn" onclick="openOptionsModal()" id="optBtnHud" title="Optionen [Esc]">Optionen</button>
+        <button class="sm-btn" onclick="openMainMenu()" title="Hauptmenü">Menü</button>
+      </div>
+      <div class="rep-list collapsed-rep" id="repList"></div>
+      <div id="activeMissionHud">Freier Kapitän</div>
+    </div>
+  </div>
+
+  <div id="chatterBox">
+    <div class="portrait-box" id="chatterPortrait" style="width:56px; height:42px; aspect-ratio:4/3;"></div>
+    <div>
+      <div id="chatterSpeaker" style="color:#ffd700; font-size:12.5px; font-weight:bold;">Bootsmann</div>
+      <div id="chatterText" style="color:#f8fafc; font-size:13px; font-style:italic;"></div>
+    </div>
+  </div>
+
+  <div id="actionPromptsWrap">
+    <div id="dockPrompt" class="prompt-btn" onclick="game.isSneakingInPort=false; openPortModal()">Hafen anlaufen [F]</div>
+    <div id="villagePrompt" class="prompt-btn explore" onclick="openVillageModal()">Küstendorf anlaufen [F]</div>
+    <div id="hideoutPrompt" class="prompt-btn hideout" onclick="openHideoutModal()">Küsten-Bauplatz [F / H]</div>
+    <div id="enclavePrompt" class="prompt-btn enclave" onclick="if(window.nearWololoShrine && window.openWololoModal) openWololoModal(); else openEnclaveModal();">Geisterpiraten-Enklave [F]</div>
+    <div id="siegePrompt" class="prompt-btn board" onclick="startFortSiegeBoarding()">Sturmreife Festung angreifen [V]</div>
+    <div id="boardPrompt" class="prompt-btn board" onclick="startBoardingCombat()">Schiff entern [B]</div>
+    <div id="hailPrompt" class="prompt-btn hail" onclick="requestCaptainHail()">Kontaktanfrage senden [U]</div>
+    <div id="explorePrompt" class="prompt-btn explore" onclick="openLandExploration()">Beiboot / Landgang [G]</div>
+  </div>
+
+  <div id="proximityChatBar">
+    <input id="proximityShoutInput" type="text" maxlength="90" placeholder="Nachricht per Sprachrohr rufen [Enter]...">
+    <button class="sm-btn" id="shoutSendBtn" onclick="sendProximityShout()">Rufen</button>
+    <button class="sm-btn" id="micToggleBtn" onclick="VoiceChatManager.toggleMic()">Stumm</button>
+  </div>
+
+  <div id="eventLog">1714 - Blood and Doubloons</div>
+
+  <div id="controlsHintWrap">
+    <div id="controlsHint"></div>
+    <button id="toggleControlsBtn" onclick="toggleControlsHint()">Steuerung</button>
+  </div>
+
+  <div id="shipInvOverlay" class="overlay" style="z-index:42;">
+    <div class="modal-card" style="width:1160px;">
+      <div class="modal-header">
+        <h1 style="color:#ffd700; font-size:24px;">Schiff, Offiziere, Boni &amp; Inventar</h1>
+        <button class="primary-btn" onclick="toggleShipInventoryModal()">Schließen (I / Esc)</button>
+      </div>
+      <div id="shipInvBody"></div>
+    </div>
+  </div>
+
+  <div id="gameOverOverlay" class="overlay" style="z-index:85; background:rgba(2, 4, 8, 0.94);">
+    <div class="modal-card" style="width:680px; border-color:#ef4444;">
+      <div id="gameOverBody"></div>
+    </div>
+  </div>
+
+  <div id="mpLobbyOverlay" class="overlay" style="z-index:65;">
+    <div class="modal-card" style="width:980px;">
+      <div class="modal-header">
+        <h1 style="color:#38bdf8; font-size:24px;">Mehrspieler &amp; Arena-Auswahl</h1>
+        <button class="primary-btn" onclick="closeMultiplayerLobby()">Schließen (Esc)</button>
+      </div>
+      <div id="mpLobbyBody"></div>
+    </div>
+  </div>
+
+  <div id="portOverlay" class="overlay">
+    <div class="modal-card" id="portModalCard">
+      <div class="modal-header" id="portModalHeader">
+        <div>
+          <h1 id="portTitle" style="color:#ffd700; font-size:24px;">Hafen</h1>
+          <div id="portSubtitle" style="font-size:13px; color:#94a3b8;"></div>
+        </div>
+        <div style="text-align:right;">
+          <div style="font-size:13.5px; font-weight:bold;">
+            Gold <span id="portGold" style="color:#ffd700;">0</span> &nbsp;|&nbsp;
+            Fracht <span id="portCargo">0 / 60</span> &nbsp;|&nbsp;
+            Holz <span id="portTimber">0</span> &nbsp;|&nbsp;
+            Tuch <span id="portCanvas">0</span> &nbsp;|&nbsp;
+            Prov. <span id="portFood">0</span> &nbsp;|&nbsp;
+            Rum <span id="portRum">0</span> &nbsp;|&nbsp;
+            Gefangene <span id="portPrisoners">0</span>
+          </div>
+          <div style="font-size:12px; color:#cbd5e1; margin-top:4px;" id="portSpecialInfo"></div>
+        </div>
+      </div>
+
+      <div id="tab_overview" class="tab-content active"></div>
+
+      <div id="portDistrictNavWrap" style="display:none;" class="district-nav-bar">
+        <button class="action-btn" style="background:#1e293b; border-color:#ffd700; color:#ffd700; padding:7px 14px;" onclick="switchPortTab('overview')">
+          <span>Zurück zur Hafenansicht</span>
+        </button>
+        <div id="portActiveBuildingTitle" style="color:#fde047; font-size:16px; font-weight:bold;"></div>
+        <button class="primary-btn" id="btnClosePort" style="padding:6px 14px; font-size:13px;" onclick="closePortModal()">Anker lichten &amp; Auslaufen</button>
+      </div>
+
+      <div id="tab_shipyard" class="tab-content"></div>
+      <div id="tab_armory" class="tab-content"></div>
+      <div id="tab_market" class="tab-content"></div>
+      <div id="tab_tavern" class="tab-content"></div>
+      <div id="tab_gov" class="tab-content"></div>
+    </div>
+  </div>
+
+  <div id="optionsOverlay" class="overlay" style="z-index:60;">
+    <div class="modal-card" style="width:820px;">
+      <div class="modal-header">
+        <h1 style="color:#ffd700; font-size:24px;" id="optionsModalTitle">Optionen</h1>
+        <button class="primary-btn" id="optionsCloseBtn" onclick="closeOptionsModal()">Schließen (Esc)</button>
+      </div>
+      <div id="optionsBody"></div>
+    </div>
+  </div>
+
+  <div id="logbookOverlay" class="overlay" style="z-index:30;">
+    <div class="modal-card" style="width:940px;">
+      <div class="modal-header">
+        <h1 style="color:#ffd700; font-size:24px;" id="logbookTitle">Kapitäns-Logbuch</h1>
+        <button class="primary-btn" onclick="toggleLogbookModal()">Schließen (L / Esc)</button>
+      </div>
+      <div id="logbookBody"></div>
+    </div>
+  </div>
+
+  <div id="enclaveOverlay" class="overlay" style="z-index:30;">
+    <div class="modal-card" style="background:#041511;">
+      <div class="modal-header" id="enclaveModalHeader" style="border-bottom-color:#065f46;">
+        <h1 style="color:#34d399; font-size:24px;" id="enclaveTitle">Geisterpiraten-Enklave</h1>
+        <button class="primary-btn" style="background:#059669; border-color:#34d399;" onclick="closeEnclaveModal()">Segel setzen (Esc)</button>
+      </div>
+      <div id="enclaveBody"></div>
+    </div>
+  </div>
+
+  <div id="zilchOverlay" class="overlay" style="z-index:35;">
+    <div class="modal-card" style="width:920px;">
+      <div class="modal-header">
+        <h1 style="color:#ffd700; font-size:24px;" id="zilchModalTitle">Seemanns-Knobeln (Becher &amp; Knochen)</h1>
+        <button class="primary-btn" id="zilchLeaveBtn" onclick="closeZilchModal()">Tisch verlassen (Esc)</button>
+      </div>
+      <div id="zilchBody"></div>
+    </div>
+  </div>
+
+  <div id="villageOverlay" class="overlay">
+    <div class="modal-card" style="width:940px;">
+      <div class="modal-header">
+        <h1 style="color:#2ecc71; font-size:24px;" id="villageTitle">Fischerdorf</h1>
+        <button class="primary-btn" onclick="closeVillageModal()">Segel setzen (Esc)</button>
+      </div>
+      <div id="villageBody"></div>
+    </div>
+  </div>
+
+  <div id="talkOverlay" class="overlay">
+    <div class="modal-card" style="width:820px;">
+      <div class="modal-header">
+        <h1 style="color:#38bdf8; font-size:24px;" id="talkTitle">Unterhaltung</h1>
+        <button class="primary-btn" onclick="closeCaptainTalkModal()">Weitersegeln (Esc)</button>
+      </div>
+      <div id="talkBody"></div>
+    </div>
+  </div>
+
+  <div id="boardingOverlay" class="overlay">
+    <div class="modal-card" style="width:1120px;">
+      <div class="modal-header">
+        <h1 style="color:#ef4444; font-size:24px;" id="boardingTitle">Taktisches 2.5D-Gefecht</h1>
+        <div id="boardingRoundText" style="color:#ffd700; font-weight:bold;">Runde 1</div>
+      </div>
+      <canvas id="boardingAnimCanvas" width="1040" height="520" style="width:100%; height:500px; border:2px solid #d4af37; border-radius:8px; background:#05101a; margin-bottom:10px; cursor:pointer;"></canvas>
+      <div id="boardingBody"></div>
+    </div>
+  </div>
+
+  <div id="exploreOverlay" class="overlay">
+    <div class="modal-card" style="width:920px;">
+      <div class="modal-header">
+        <h1 style="color:#2ecc71; font-size:24px;" id="exploreTitle">Landgang &amp; Schatzsuche</h1>
+        <button class="primary-btn" id="exploreCloseBtn" onclick="closeLandExploration()">Zurück aufs Schiff (Esc)</button>
+      </div>
+      <div id="exploreBody"></div>
+    </div>
+  </div>
+
+  <div id="hideoutOverlay" class="overlay">
+    <div class="modal-card" style="width:1080px;">
+      <div class="modal-header">
+        <h1 style="color:#a855f7; font-size:24px;" id="hideoutTitle">Kolonie-Basis</h1>
+        <button class="primary-btn" onclick="closeHideoutModal()">Segel setzen (Esc)</button>
+      </div>
+      <div id="hideoutBody"></div>
+    </div>
+  </div>
+
+  <div id="captainOverlay" class="overlay">
+    <div class="modal-card" style="width:1040px;">
+      <div class="modal-header">
+        <div style="display:flex; align-items:center; gap:12px;">
+          <div class="portrait-box" id="capModalPortrait" style="width:76px; height:57px; aspect-ratio:4/3;"></div>
+          <div>
+            <h1 style="color:#ffd700; font-size:24px;" id="capModalTitle">Kapitän</h1>
+            <div style="font-size:13px; color:#38bdf8;" id="capModalSub"></div>
+          </div>
+        </div>
+        <button class="primary-btn" onclick="toggleCaptainModal()">Schließen (K / Esc)</button>
+      </div>
+      <div id="captainModalBody"></div>
+    </div>
+  </div>
+
+  <div id="mapOverlay" class="overlay">
+    <div class="modal-card" style="width:880px; text-align:center;">
+      <div class="modal-header">
+        <h1 style="color:#ffd700; font-size:24px;" id="mapModalTitle">Seekarte der Karibik (1714)</h1>
+        <button class="primary-btn" onclick="toggleWorldMap()">Schließen (M / Esc)</button>
+      </div>
+      <canvas id="bigMapCanvas" width="820" height="540" style="border:2px solid #b8860b; border-radius:6px; background:#051c2c; cursor:crosshair;"></canvas>
+      <div style="font-size:13px; color:#cbd5e1; margin-top:8px;" id="mapFooterHint"></div>
+    </div>
+  </div>
+</div>
+
+<script src="portraits.js"></script>
+<script src="scene_bgs.js"></script>
+<script src="locales_bundle.js"></script>
+<script src="i18n.js"></script>
+<script src="audio.js"></script>
+<script src="data.js"></script>
+<script src="psychotest.js"></script>
+<script src="ship_pets_rats.js"></script>
+<script src="skilltrees.js"></script>
+<script src="ship_cutaway_ui.js"></script>
+<script src="ship_captain_inv.js"></script>
+<script src="adventures_voodoo.js"></script>
+<script src="hideout_logbook.js"></script>
+<script src="spyglass_chat.js"></script>
+<script src="mp_client.js"></script>
+<script src="menu_save.js"></script>
+<script src="port_ui.js"></script>
+<script src="boarding_land.js"></script>
+<script src="world_render_atlases.js"></script>
+<script src="world_render_25d.js"></script>
+<script src="world_render_ships.js"></script>
+<script src="engine_init.js"></script>
+<script src="engine_sim.js"></script>
+<script src="engine_loop.js"></script>
+<script>
+  (function initMenuBackgroundVideoController() {
+    const vid = document.getElementById('menuBgVideo');
+    const gif = document.getElementById('menuBgGif');
+    const overlay = document.getElementById('mainMenuOverlay');
+    if (!vid) return;
+
+    const activateFallbackGif = () => {
+      vid.style.display = 'none';
+      if (gif) gif.style.display = 'block';
+    };
+
+    vid.addEventListener('error', activateFallbackGif);
+    const sources = vid.querySelectorAll('source');
+    if (sources.length > 0) {
+      sources[sources.length - 1].addEventListener('error', activateFallbackGif);
+    }
+
+    const syncPlayback = () => {
+      if (vid.style.display === 'none') return;
+      const menuHidden = overlay && overlay.classList.contains('hidden');
+      if (menuHidden) {
+        if (!vid.paused) vid.pause();
+      } else if (vid.paused) {
+        const p = vid.play();
+        if (p && typeof p.catch === 'function') p.catch(() => {});
+      }
+    };
+
+    if (overlay && typeof MutationObserver !== 'undefined') {
+      new MutationObserver(syncPlayback).observe(overlay, { attributes: true, attributeFilter: ['class'] });
+    }
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) { if (!vid.paused) vid.pause(); }
+      else syncPlayback();
+    });
+    syncPlayback();
+  })();
+</script>
+</body>
+</html>
